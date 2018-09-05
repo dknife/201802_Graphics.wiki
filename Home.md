@@ -15,6 +15,12 @@
 
 [pyOpenGL] py -m pip install pyOpenGL
 
+* PyCharm에서 패키지 인스톨이 안되는 경우
+1. 내가 현재 바른 interpreter를 사용하는지 확인
+2. PIP 버전이 낮아서 설치가 안되는 경우 존재
+  > C:\ py -m pip install pyOpeGL 과 같이 명령어로 설치하면 설치 됨
+  > C:\ py -m pip install --upgrade pip 로 pip를 최신 버전으로 업그레이드 가능
+
 [GLUT](https://github.com/dknife/Graphics2017/raw/master/download/glut32.dll) glut32.dll >> C:\Windows\SysWoW64
 
 #### 실습

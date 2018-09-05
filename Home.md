@@ -15,7 +15,7 @@
 
 [pyOpenGL] py -m pip install pyOpenGL
 
-[GLUT](https://github.com/dknife/Graphics2017/raw/master/download/glut32.dll) glut32.lib >> C:\Windows\SysWoW64
+[GLUT](https://github.com/dknife/Graphics2017/raw/master/download/glut32.dll) glut32.dll >> C:\Windows\SysWoW64
 
 #### 실습
 

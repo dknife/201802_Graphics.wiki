@@ -23,6 +23,9 @@
 
 [GLUT](https://github.com/dknife/Graphics2017/raw/master/download/glut32.dll) glut32.dll >> C:\Windows\SysWoW64
 
+32 bit dll >> C:\Windows\SysWoW64
+64 bit dll >> C:\Windows\System32
+
 #### 실습
 
 [[실습1|Graphics_Test]]

@@ -31,6 +31,10 @@
 
 64 bit dll (freeglut.dll) >> C:\Windows\System32
 
+#### 과제 
+
+과제 1: 파이썬 코딩 환경을 구축하고, OpenGL 예제 코드를 고쳐 자신의 학번과 이름이 타이틀바에 표시되도록 실행한 뒤 캡쳐하여 온다.
+
 #### 실습
 
 [[실습1|Graphics_Test]]

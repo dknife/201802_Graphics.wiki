@@ -28,6 +28,7 @@
 [64비트 버전 다운로드](https://github.com/dknife/201502_Graphics/raw/master/Resources/freeglut3.0_64.zip)
 
 32 bit dll (freeglut.dll) >> C:\Windows\SysWoW64
+
 64 bit dll (freeglut.dll) >> C:\Windows\System32
 
 #### 실습

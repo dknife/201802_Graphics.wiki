@@ -42,5 +42,7 @@
 
 #### 실습
 
-[[실습1|Graphics_Test]]
+[[실습1 그래픽스 실행 환경 테스트|Graphics_Test]] 
+
+[[실습2 파이선 프로그래밍 기초|2018_Graphics_pythonBasics]] 
 

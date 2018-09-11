@@ -49,5 +49,7 @@
 
 #### 강의노트
 
-[강의 1 그래픽스 소개]()
+[강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
+
+[강의 2 OpenGL 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec3_OpenGLIntro.pdf)
 

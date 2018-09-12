@@ -52,7 +52,7 @@
 
 [[실습 2-1 GLUT을 이용한 윈도 생성|2018_Graphics_glutwindow]] 
 
-
+[[실습 2-2 GLUT MainLoop과 display callback 등록|2018_Graphics_mainloop]] 
 
 #### 강의노트
 

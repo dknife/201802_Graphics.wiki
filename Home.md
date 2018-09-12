@@ -42,9 +42,16 @@
 
 #### 실습
 
-[[실습1 그래픽스 실행 환경 테스트|Graphics_Test]] 
+### 실습 1 - 환경 구축
 
-[[실습2 파이선 프로그래밍 기초|2018_Graphics_pythonBasics]] 
+[[실습 1-1 그래픽스 실행 환경 테스트|Graphics_Test]] 
+
+[[실습 1-2 파이선 프로그래밍 기초|2018_Graphics_pythonBasics]] 
+
+### 실습 2 - OpenGL 시작
+
+[[실습 2-1 GLUT을 이용한 윈도 생성|2018_Graphics_glutwindow]] 
+
 
 
 #### 강의노트

@@ -56,6 +56,8 @@
 
 [[실습 2-3 Primitive를 이용한 그리기 시작|2018_Graphics_primitive]] 
 
+[[실습 2-4 Primitive를 이용한 풍경 그리기|2018_Graphics_scene]] 
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

@@ -60,6 +60,8 @@
 
 [[실습 2-4 Primitive를 이용한 풍경 그리기|2018_Graphics_scene]] 
 
+[[실습 2-5 별 그리기|2018_Graphics_scenewithStars]] 
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

@@ -56,11 +56,17 @@
 
 [[실습 2-2 GLUT MainLoop과 display callback 등록|2018_Graphics_mainloop]] 
 
-[[실습 2-3 Primitive를 이용한 그리기 시작|2018_Graphics_primitive]] 
+##### 분반 1
 
-[[실습 2-4 Primitive를 이용한 풍경 그리기|2018_Graphics_scene]] 
+[[실습 2-3-1 Primitive를 이용한 그리기 시작|2018_Graphics_primitive]] 
 
-[[실습 2-5 별 그리기|2018_Graphics_scenewithStars]] 
+[[실습 2-4-1 Primitive를 이용한 풍경 그리기|2018_Graphics_scene]] 
+
+[[실습 2-5-1 별 그리기|2018_Graphics_scenewithStars]] 
+
+##### 분반 2
+
+[[실습 2-3-2 Primitive를 이용한 그리기 시작|2018_Graphics_primitive02]] 
 
 #### 강의노트
 

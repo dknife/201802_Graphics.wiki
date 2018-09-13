@@ -70,7 +70,9 @@
 
 [[실습 2-4-2 Primitive를 이용한 풍경 그리기|2018_Graphics_scene02]] 
 
-[[실습 2-4-3 N-gon 그리기 / 원 그리기|2018_Graphics_scene02B]]
+[[실습 2-5-2 N-gon 그리기 / 원 그리기|2018_Graphics_scene02B]]
+
+[[실습 2-6-2 별 그리기 / 원 그리기|2018_Graphics_Bintang02]]
 
 #### 강의노트
 

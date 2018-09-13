@@ -1,0 +1,60 @@
+``` python
+
+# opengl을 사용할 수 있도록 필요한 모듈을 import 한다.
+
+from OpenGL.GLUT import *
+from OpenGL.GLU import *
+from OpenGL.GL import *
+
+def myDisplay() :
+    glClear(GL_COLOR_BUFFER_BIT)
+
+
+
+    glBegin(GL_QUADS)
+    glColor3f(0, 0, 1)
+    glVertex2f(-0.75, 0.50)
+    glVertex2f(-1.00, 0.25)
+    glVertex2f( 0.00, 0.25)
+    glVertex2f(-0.25, 0.50)
+    glColor3f(1,1,0)
+    glVertex2f(-0.75, 0.25)
+    glVertex2f(-0.75,-0.25)
+    glVertex2f(-0.25,-0.25)
+    glVertex2f(-0.25, 0.25)
+    glEnd()
+
+    glBegin(GL_TRIANGLES)
+    glColor3f(0.2, 0.7, 0.2)
+    glVertex2f(-0.25,-0.25)
+    glVertex2f( 1.00,-0.25)
+    glVertex2f( 0.75, 0.50)
+    glEnd()
+
+    glFlush()
+    return
+
+def main() :
+    # glut 초기화
+    glutInit(sys.argv)
+
+    # glut를 이용한 윈도우 설정
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB)
+    glutInitWindowSize(512,512)
+
+    glutInitWindowPosition(100,100)
+    glutCreateWindow(b"My First GL Window")
+
+    glClearColor(1.0, 0.0, 0.0, 1.0) # rgba
+
+    # display callback 등록
+    glutDisplayFunc(myDisplay)
+
+    # Enter main loop
+    glutMainLoop()
+
+
+if __name__ == "__main__" :
+    main()
+
+```

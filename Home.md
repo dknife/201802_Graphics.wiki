@@ -70,6 +70,8 @@
 
 [[실습 2-4-2 Primitive를 이용한 풍경 그리기|2018_Graphics_scene02]] 
 
+[[실습 2-4-3 N-gon 그리기 / 원 그리기|2018_Graphics_scene02B]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

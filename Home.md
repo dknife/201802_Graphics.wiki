@@ -82,6 +82,8 @@
 
 [[실습 3-3 Camera Zoom-in/out|2018_Graphics_zoominout]]
 
+[[실습 3-4 화면 크기 변경|2018_Graphics_reshape]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

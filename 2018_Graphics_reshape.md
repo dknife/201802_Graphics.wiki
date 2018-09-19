@@ -5,13 +5,20 @@ from OpenGL.GL import *
 
 from math import *
 
+def myReshape(w, h) :
 
-def myDisplay():
-    # matrix 설정
+    # 화면 가로세로비
+    aspectRatio = float(w)/h
 
     glMatrixMode(GL_PROJECTION)
     glLoadIdentity()
-    #glOrtho(-1,1,-1,1,-1,1)
+    glOrtho(-aspectRatio, aspectRatio, -1, 1, -1, 1)
+    glViewport(0,0, w,h)
+
+
+
+def myDisplay():
+    # matrix 설정
 
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()
@@ -45,6 +52,7 @@ def main(arg) :
     # clear color setting
     glClearColor(0, 0, 0, 1);
 
+    glutReshapeFunc(myReshape)
     glutDisplayFunc(myDisplay)
     glutIdleFunc(myDisplay)
 
@@ -53,5 +61,4 @@ def main(arg) :
 
 if __name__ == "__main__" :
     main(sys.argv)
-
 ```

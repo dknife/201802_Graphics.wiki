@@ -80,6 +80,8 @@
 
 [[실습 3-2 idle 함수를 이용한 물체 회전 애니메이션 (원근없음)|2018_Graphics_ani]]
 
+[[실습 3-3 Camera Zoom-in/out|2018_Graphics_zoominout]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

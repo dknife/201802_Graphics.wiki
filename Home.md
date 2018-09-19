@@ -74,6 +74,10 @@
 
 [[실습 2-6-2 별 그리기 / 원 그리기|2018_Graphics_Bintang02]]
 
+### 실습 3 - OpenGL 행렬의 이해
+
+[[실습 3-1 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

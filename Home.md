@@ -88,6 +88,8 @@
 
 [[실습 3-5 3차원 객체의 서로 가림 문제 - |2018_Graphics_occlusionProblem]]
 
+[[실습 3-5 3차원 객체의 서로 가림 문제 해결|2018_Graphics_occlusionProblemSolved]]
+
 
 #### 강의노트
 

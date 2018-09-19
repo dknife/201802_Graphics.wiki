@@ -86,6 +86,9 @@
 
 [[실습 3-4 화면 크기 변경 - gluPerspective|2018_Graphics_reshapeP]]
 
+[[실습 3-5 3차원 객체의 서로 가림 문제 - |2018_Graphics_occlusionProblem]]
+
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

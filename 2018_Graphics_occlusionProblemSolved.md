@@ -68,7 +68,7 @@ def main(arg) :
     glutInit(arg)
 
     # window setting
-    **glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)**
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
     glutInitWindowSize(512,512)
     glutInitWindowPosition(100, 100)
     glutCreateWindow(b"Perspective Cam")

@@ -78,6 +78,8 @@
 
 [[실습 3-1 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix]]
 
+[[실습 3-2 idle 함수를 이용한 물체 회전 애니메이션 (원근없음)|2018_Graphics_ani]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

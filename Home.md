@@ -82,7 +82,9 @@
 
 [[실습 3-3 Camera Zoom-in/out|2018_Graphics_zoominout]]
 
-[[실습 3-4 화면 크기 변경|2018_Graphics_reshape]]
+[[실습 3-4 화면 크기 변경 - ortho|2018_Graphics_reshape]]
+
+[[실습 3-4 화면 크기 변경 - gluPerspective|2018_Graphics_reshapeP]]
 
 #### 강의노트
 

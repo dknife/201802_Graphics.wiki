@@ -98,6 +98,8 @@
 
 [[실습 3-2-2 물체 애니메이션과 gluPerspective 사용 (원근 표현)|2018_Graphics_projection02]]
 
+[[실습 3-2-3 gluPerspective를 사용한 zoom-in/out (keyboard) |2018_Graphics_zoom02]]
+
 
 
 #### 강의노트

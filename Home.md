@@ -96,6 +96,10 @@
 
 [[실습 3-1-2 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix02]]
 
+[[실습 3-2-2 물체 애니메이션과 gluPerspective 사용 (원근 표현)|2018_Graphics_projection02]]
+
+
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

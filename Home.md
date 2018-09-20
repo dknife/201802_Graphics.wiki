@@ -102,6 +102,8 @@
 
 [[실습 3-2-4 그림의 왜곡이 발생하는 프로젝션 상태 |2018_Graphics_distortion02]]
 
+[[실습 3-2-4 Reshape 이벤트의 처리|2018_Graphics_reshape02]]
+
 
 
 #### 강의노트

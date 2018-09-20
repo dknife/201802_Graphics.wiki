@@ -108,6 +108,7 @@
 
 [[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - perspective|2018_Graphics_reshapeUpdated02B]]
 
+[[실습 3-2-6 깊이버퍼의 사용|2018_Graphics_depthBuffer02]]
 
 
 #### 강의노트

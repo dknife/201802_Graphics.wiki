@@ -104,7 +104,9 @@
 
 [[실습 3-2-4 Reshape 이벤트의 처리|2018_Graphics_reshape02]]
 
-[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션|2018_Graphics_reshapeUpdated02]]
+[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - ortho|2018_Graphics_reshapeUpdated02]]
+
+[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - perspective|2018_Graphics_reshapeUpdated02B]]
 
 
 

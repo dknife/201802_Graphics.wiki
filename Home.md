@@ -100,6 +100,8 @@
 
 [[실습 3-2-3 gluPerspective를 사용한 zoom-in/out (keyboard) |2018_Graphics_zoom02]]
 
+[[실습 3-2-4 그림의 왜곡이 발생하는 프로젝션 상태 |2018_Graphics_distortion02]]
+
 
 
 #### 강의노트

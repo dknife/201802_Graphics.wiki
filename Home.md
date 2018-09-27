@@ -112,6 +112,11 @@
 
 [[실습 3-2-7 카메라 조작|2018_Graphics_cameraMove02]]
 
+### 실습 4 - OpenGL 변환의 이해
+
+#### 2분반
+
+[[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]
 
 
 #### 강의노트

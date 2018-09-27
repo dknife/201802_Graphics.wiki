@@ -124,6 +124,8 @@
 
 [[실습 4-4-2 지역좌표계 / 행렬스택|2018_Graphics_transform_matrixStack]]
 
+[[실습 4-4-2 크기변경|2018_Graphics_transform_scale]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

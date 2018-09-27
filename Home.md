@@ -133,6 +133,8 @@
 
 [[실습 4-7-2 간단한 계층적 모델링으로 구현된 로봇의 손|2018_Graphics_transform_robotHand]]
 
+[[실습 4-8-2 태양과 지구, 달|2018_Graphics_transform_simpleSolarSystem]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

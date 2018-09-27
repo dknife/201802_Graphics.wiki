@@ -118,6 +118,8 @@
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]
 
+[[실습 4-2-2 이동 변환 적용|2018_Graphics_transform_translate]]
+
 
 #### 강의노트
 

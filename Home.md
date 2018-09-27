@@ -120,6 +120,8 @@
 
 [[실습 4-2-2 이동 변환 적용|2018_Graphics_transform_translate]]
 
+[[실습 4-3-2 이동과 회전 복합 변환|2018_Graphics_transform_translateAndRotate]]
+
 
 #### 강의노트
 

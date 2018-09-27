@@ -124,7 +124,9 @@
 
 [[실습 4-4-2 지역좌표계 / 행렬스택|2018_Graphics_transform_matrixStack]]
 
-[[실습 4-4-2 크기변경|2018_Graphics_transform_scale]]
+[[실습 4-5-2 크기변경|2018_Graphics_transform_scale]]
+
+[[실습 4-6-2 로봇팔(크기변경이 포함된 누적 변환)|2018_Graphics_transform_accum_scale]]
 
 #### 강의노트
 

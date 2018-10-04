@@ -141,6 +141,8 @@
 
 [[실습 5-1-2 태양계 구현하기|2018_Graphics_transform_solarSystem]]
 
+[[실습 5-1-2 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

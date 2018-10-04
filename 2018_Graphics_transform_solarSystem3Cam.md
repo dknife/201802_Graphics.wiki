@@ -178,22 +178,25 @@ def disp() :
     glFlush()
 
 
-# windowing
-glutInit(sys.argv)
-glutInitDisplayMode(GLUT_SINGLE|GLUT_RGB)
-glutInitWindowSize(512,512)
-glutInitWindowPosition(512,0)
-glutCreateWindow(b"Test Window")
+def main() :
+    # windowing
+    glutInit(sys.argv)
+    glutInitDisplayMode(GLUT_SINGLE|GLUT_RGB)
+    glutInitWindowSize(512,512)
+    glutInitWindowPosition(512,0)
+    glutCreateWindow(b"Test Window")
 
-glClearColor(0, 0.0, 0.0, 0)
+    glClearColor(0, 0.0, 0.0, 0)
+
+    # register callbacks
+    glutDisplayFunc(disp)
+    glutIdleFunc(disp)
+    glutKeyboardFunc(key)
+
+    # enter main infinite-loop
+    glutMainLoop()
 
 
-# register callbacks
-glutDisplayFunc(disp)
-glutIdleFunc(disp)
-glutKeyboardFunc(key)
-
-# enter main infinite-loop
-glutMainLoop()
-
+if __name__ == "__main__" :
+    main()
 ```

@@ -141,7 +141,9 @@
 
 [[실습 5-1-2 태양계 구현하기|2018_Graphics_transform_solarSystem]]
 
-[[실습 5-1-2 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
+[[실습 5-2-2 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
+
+[[실습 5-3-2 태양계 내에서 카메라 조작|2018_Graphics_transform_solarSystem3Cam]]
 
 #### 강의노트
 

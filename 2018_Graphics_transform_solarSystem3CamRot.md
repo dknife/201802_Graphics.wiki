@@ -1,6 +1,11 @@
 #### Camera.py
 
 ``` python
+from OpenGL.GL import *
+from OpenGL.GLU import *
+from math import *
+import numpy as np
+
 
 def rotate(v, angle, axis) :
     c = cos(angle)
@@ -13,12 +18,6 @@ def rotate(v, angle, axis) :
     R3 = np.array([z*x*C-y*s, z*y*C+x*s, z*z*C+c])
 
     return np.array([R1.dot(v), R2.dot(v), R3.dot(v)])
-
-from OpenGL.GL import *
-from OpenGL.GLU import *
-from math import *
-
-import numpy as np
 
 class Camera :
 

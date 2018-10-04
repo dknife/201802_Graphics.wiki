@@ -1,9 +1,11 @@
 #### Camera.py
 
 ``` python
+
 from OpenGL.GL import *
 from OpenGL.GLU import *
 from math import *
+
 import numpy as np
 
 
@@ -19,8 +21,8 @@ def rotate(v, angle, axis) :
 
     return np.array([R1.dot(v), R2.dot(v), R3.dot(v)])
 
-class Camera :
 
+class Camera :
 
     def __init__(self):  # 생성자(constructor)
         self.loc = np.array([0.0, 0.0,  0.0])
@@ -32,6 +34,10 @@ class Camera :
         self.fov = 60.0
         self.near= 0.1
         self.far = 100.0
+
+    def setCameraLoc(self, loc):
+        self.loc = loc
+        self.tar = self.loc + self.dir
 
     def setCamera(self, loc, tar, up):
         self.loc, self.tar, self.up = loc, tar, up
@@ -68,21 +74,41 @@ class Camera :
     def moveBackward(self, step=1.0):
         self.moveForward(-step)
 
+    def moveForward(self, step=1.0):
+        self.tar += self.dir * step
+        self.loc += self.dir * step
+
+    def moveBackward(self, step=1.0):
+        self.moveForward(-step)
+
     def moveRight(self, step=1.0):
-        self.tar += self.right*step
+        self.tar += self.right * step
         self.loc += self.right * step
 
     def moveLeft(self, step=1.0):
         self.moveRight(-step)
 
     def zoomIn(self):
-        return
+        self.fov *= 0.95
 
     def zoomOut(self):
-        return
+        self.fov *= 1.05
 
+    def turnRight(self, angle=0.01):
+        self.right = rotate(self.right, -angle, self.up)
+        self.dir = rotate(self.dir, -angle, self.up)
+        self.tar = self.loc + self.dir
 
+    def turnLeft(self, angle=0.01):
+        self.turnRight(-angle)
 
+    def turnUp(self, angle=0.01):
+        self.up = rotate(self.up, angle, self.right)
+        self.dir = rotate(self.dir, angle, self.right)
+        self.tar = self.loc + self.dir
+
+    def turnDown(self, angle=0.01):
+        self.turnUp(-angle)
 
 ```
 
@@ -132,6 +158,19 @@ def key(k, x, y) :
         myCamera.moveRight()
     if k == b"a" :
         myCamera.moveLeft()
+    if k == b"," :
+        myCamera.zoomIn()
+    if k == b"." :
+        myCamera.zoomOut()
+    if k == b"q" :
+        myCamera.turnLeft()
+    if k == b"e" :
+        myCamera.turnRight()
+    if k == b"u" :
+        myCamera.turnUp()
+    if k == b"j" :
+        myCamera.turnDown()
+
 
 def disp() :
     global angle
@@ -189,6 +228,8 @@ def disp() :
     glPopMatrix()
     glFlush()
 
+    myCamera.setCameraLoc(
+        np.array([10.0*math.cos(angle*0.01), 0, 10.0*math.sin(angle*0.01)]))
 
 def main() :
     # windowing

@@ -145,6 +145,8 @@
 
 [[실습 5-3-2 태양계 내에서 카메라 조작|2018_Graphics_transform_solarSystem3Cam]]
 
+[[실습 5-4-2 태양계 내에서 카메라 조작 (회전)|2018_Graphics_transform_solarSystem3CamRot]]
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

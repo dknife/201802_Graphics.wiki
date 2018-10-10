@@ -28,6 +28,19 @@ def drawAxes() :
     glEnd()
     glLineWidth(1)
 
+def drawPlanet(distance, angle, radius) :
+    glBegin(GL_LINE_LOOP)
+    for i in range(36):
+        theta = 3.141592*(i*10)/180.0
+        x,z = distance*sin(theta), distance*cos(theta)
+        glVertex3f(x,0,z)
+    glEnd()
+
+    glRotatef(angle, 0, 1, 0)
+    glTranslatef(distance, 0.0, 0.0)
+    glutWireSphere(radius, 10, 10)
+
+
 def myDisplay():
     global angle
 
@@ -40,7 +53,7 @@ def myDisplay():
 
 
 
-    angle += 0.2
+    angle += 0.1
 
 
     # world coordinate
@@ -51,6 +64,11 @@ def myDisplay():
     drawAxes()
     glColor3f(1,1,0)
     glutWireSphere(1.0, 10, 10)
+
+
+    # earth
+    glColor3f(0,1,0.5)
+    drawPlanet(5.0, angle, 0.3)
 
 
     glFlush()

@@ -133,6 +133,8 @@
 
 [[실습 4-1-7 관절 구현|201801_Graphics_transform_robotjoint]]
 
+[[실습 4-1-8 계층적 구조를 가진 로봇 팔 구현|201801_Graphics_transform_robotArmHierarchical]]
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]

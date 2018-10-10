@@ -129,6 +129,8 @@
 
 [[실습 4-1-5 행렬 스택 활용하기|201801_Graphics_transform_matrixStack]]
 
+[[실습 4-1-6 로봇 팔 기본 객체|201801_Graphics_transform_robotBasic]]
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]

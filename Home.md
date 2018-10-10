@@ -125,6 +125,8 @@
 
 [[실습 4-1-3 복잡한 변환 누적|201801_Graphics_transform_translateRotateComplex]]
 
+[[실습 4-1-4 지역좌표계 중심으로 사고하기|201801_Graphics_transform_localCoord]]
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]

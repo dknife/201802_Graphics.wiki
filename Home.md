@@ -135,6 +135,8 @@
 
 [[실습 4-1-8 계층적 구조를 가진 로봇 팔 구현|201801_Graphics_transform_robotArmHierarchical]]
 
+[[실습 4-1-9 태양계 - 태양만 있는 코드|201801_Graphics_transform_solarSystem]]
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]

@@ -1,0 +1,142 @@
+``` python
+from OpenGL.GLUT import *
+from OpenGL.GLU import *
+from OpenGL.GL import *
+
+from math import *
+angle = 0
+
+def myReshape(w, h) :
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    gluPerspective(60, aspRatio, 0.1, 100)
+    glViewport(0, 0, w, h)
+
+def drawAxes() :
+    glLineWidth(5)
+    glBegin(GL_LINES)
+    glColor3f(1,0,0)
+    glVertex3f(0,0,0)
+    glVertex3f(0.5,0,0)
+    glColor3f(0, 1, 0)
+    glVertex3f(0,0,0)
+    glVertex3f(0,0.5,0)
+    glColor3f(0, 0, 1)
+    glVertex3f(0,0,0)
+    glVertex3f(0,0,0.5)
+    glEnd()
+    glLineWidth(1)
+
+def myDisplay():
+
+
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+    gluLookAt(0,0,15, 0,0,0, 0,1,0)
+
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+
+
+    arm1, arm2, arm3, hand = 4.0, 3.0, 2.0, 1.0
+
+
+    # world coordinate
+    drawAxes()
+
+
+    # arm1
+    glTranslatef(0.0, arm1/2.0, 0.0)
+    # arm1 coordinate
+    drawAxes()
+    glPushMatrix()
+    glScalef(arm1*0.1, arm1, arm1*0.1)
+    glColor3f(1,1,0)
+    glutWireCube(1.0)
+    glPopMatrix()
+
+
+    # arm2
+    glTranslatef(0.0, arm1/2.0, 0.0)
+    glRotatef(30, 0,0,1)
+    glTranslatef(0.0, arm2/2.0, 0.0)
+    # arm2 coordinate
+    drawAxes()
+    glPushMatrix()
+    glScalef(arm2 * 0.1, arm2, arm2 * 0.1)
+    glColor3f(1, 1, 0)
+    glutWireCube(1.0)
+    glPopMatrix()
+
+    # arm3
+    glTranslatef(0.0, arm2 / 2.0, 0.0)
+    glRotatef(30, 0, 0, 1)
+    glTranslatef(0.0, arm3 / 2.0, 0.0)
+    # arm3 coordinate
+    drawAxes()
+    glPushMatrix()
+    glScalef(arm3 * 0.1, arm3, arm3 * 0.1)
+    glColor3f(1, 1, 0)
+    glutWireCube(1.0)
+    glPopMatrix()
+
+    # hands
+
+    glPushMatrix()
+    # hand 1
+    glTranslatef(0.0, arm3 / 2.0, 0.0)
+    glRotatef(30, 0, 0, 1)
+    glTranslatef(0.0, hand / 2.0, 0.0)
+    # arm3 coordinate
+    drawAxes()
+    glPushMatrix()
+    glScalef(hand * 0.1, hand, hand * 0.1)
+    glColor3f(1, 1, 0)
+    glutWireCube(1.0)
+    glPopMatrix()
+    glPopMatrix()
+
+    # hand 2
+    glTranslatef(0.0, arm3 / 2.0, 0.0)
+    glRotatef(-30, 0, 0, 1)
+    glTranslatef(0.0, hand / 2.0, 0.0)
+    # arm3 coordinate
+    drawAxes()
+    glPushMatrix()
+    glScalef(hand * 0.1, hand, hand * 0.1)
+    glColor3f(1, 1, 0)
+    glutWireCube(1.0)
+    glPopMatrix()
+
+
+
+    glFlush()
+
+    return
+
+def main(arg) :
+    # opengl glut initialization
+    glutInit(arg)
+
+    # window setting
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
+    glutInitWindowSize(1024,512)
+    glutInitWindowPosition(100, 100)
+    glutCreateWindow(b"First GL")
+
+    # clear color setting
+    glClearColor(0, 0, 0, 1)
+    glEnable(GL_DEPTH_TEST)
+
+    glutReshapeFunc(myReshape)
+    glutDisplayFunc(myDisplay)
+    glutIdleFunc(myDisplay)
+
+    glutMainLoop()
+
+
+if __name__ == "__main__" :
+    main(sys.argv)
+
+```

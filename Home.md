@@ -131,6 +131,8 @@
 
 [[실습 4-1-6 로봇 팔 기본 객체|201801_Graphics_transform_robotBasic]]
 
+[[실습 4-1-7 관절 구현|201801_Graphics_transform_robotjoint]]
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]

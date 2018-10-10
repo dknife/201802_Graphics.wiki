@@ -137,6 +137,9 @@
 
 [[실습 4-1-9 태양계 - 태양만 있는 코드|201801_Graphics_transform_solarSystem]]
 
+[[실습 4-1-10 태양계 - 간단한 태양계|201801_Graphics_transform_solarSystem2]]
+
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]
@@ -166,6 +169,8 @@
 [[실습 5-3-2 태양계 내에서 카메라 조작|2018_Graphics_transform_solarSystem3Cam]]
 
 [[실습 5-4-2 태양계 내에서 카메라 조작 (회전)|2018_Graphics_transform_solarSystem3CamRot]]
+
+
 
 #### 강의노트
 

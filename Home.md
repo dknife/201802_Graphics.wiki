@@ -121,6 +121,9 @@
 
 [[실습 4-1-1 변환 실험을 위한 기본 코드|201801_Graphics_transform_basics]]
 
+[[실습 4-1-2 이동과 회전 변환 복합 적용|201801_Graphics_transform_translateRotate]]
+
+
 #### 2분반
 
 [[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]

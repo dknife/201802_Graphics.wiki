@@ -106,3 +106,36 @@ if __name__ == "__main__" :
     main(sys.argv)
 
 ```
+
+#### 방향광으로 수정
+``` python
+def myDisplay():
+    global time, l_position
+
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+    gluLookAt(0,0,15, 0,0,0, 0,1,0)
+
+    time += 0.01
+
+    l_position[0] = 5.0*sin(time)
+    l_position[1] = 0.0
+    l_position[2] = 1.0
+    l_position[3] = 0.0 # w = 0 -> vector
+
+    setLightPosition()
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+
+
+    for i in range(-5,5):
+        for j in range(-5,5) :
+            glPushMatrix()
+            glTranslatef(float(i), float(j), 0.0)
+            glutSolidSphere(0.5, 30,30)
+            glPopMatrix()
+
+    glFlush()
+
+    return
+```

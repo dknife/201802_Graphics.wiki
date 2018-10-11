@@ -177,6 +177,8 @@
 
 [[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]
 
+[[실습 6-2-2 조명 사용|201802_Graphics_lightingFirst]]
+
 
 #### 강의노트
 

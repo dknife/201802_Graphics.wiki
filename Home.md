@@ -171,6 +171,12 @@
 [[실습 5-4-2 태양계 내에서 카메라 조작 (회전)|2018_Graphics_transform_solarSystem3CamRot]]
 
 
+### 실습 6 - 조명의 이해
+
+#### 2분반
+
+[[실습 6-1-1 조명을 추가하기 전|201802_Graphics_lightingBasics]]
+
 
 #### 강의노트
 

@@ -179,6 +179,9 @@
 
 [[실습 6-2-2 조명 사용|201802_Graphics_lightingFirst]]
 
+[[실습 6-3-2 조명, 재질 색상 조절|201802_Graphics_lightingSecond]]
+
+
 
 #### 강의노트
 

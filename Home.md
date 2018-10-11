@@ -185,6 +185,7 @@
 
 [[실습 6-5-2 spotlight |201802_Graphics_spotLight]]
 
+[[실습 6-6-2 두 개의 spotlight |201802_Graphics_spotLight2]]
 
 
 #### 강의노트

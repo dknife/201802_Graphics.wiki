@@ -175,7 +175,7 @@
 
 #### 2분반
 
-[[실습 6-1-1 조명을 추가하기 전|201802_Graphics_lightingBasics]]
+[[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]
 
 
 #### 강의노트

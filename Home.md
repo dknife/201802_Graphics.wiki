@@ -188,7 +188,7 @@
 
 [[실습 6-6-2 두 개의 spotlight |201802_Graphics_spotLight2]]
 
-[[실습 6-7-2 조명을 받는 물체 그리기|201802_Graphics_Normal]]
+[[실습 6-7-2 조명을 받는 물체 그리기 - 이건 왜 안 될까요?|201802_Graphics_Normal]]
 
 
 #### 강의노트

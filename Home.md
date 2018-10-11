@@ -181,6 +181,8 @@
 
 [[실습 6-3-2 조명, 재질 색상 조절|201802_Graphics_lightingSecond]]
 
+[[실습 6-4-2 점광원 이동 관찰|201802_Graphics_pointLight]]
+
 
 
 #### 강의노트

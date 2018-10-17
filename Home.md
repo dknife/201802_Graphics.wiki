@@ -218,3 +218,5 @@
 [강의 4 카메라](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec5_OGLCamera.pdf)
 
 [강의 5 조명](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
+
+[강의 6 메시](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)

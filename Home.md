@@ -159,6 +159,7 @@
 
 [[실습 4-8-2 태양과 지구, 달|2018_Graphics_transform_simpleSolarSystem]]
 
+
 ### 실습 5 - OpenGL 변환의 이해 > 태양계 구현
 
 
@@ -172,6 +173,7 @@
 
 [[실습 5-4-1 전후좌우 카메라 이동 (numpy 활용)|2018_Graphics_transform_cameraMove2]]
 
+[[임의의 축을 기준으로 특정 벡터를 임의의 각도로 회전하는 함수|rotateVaboutAxis]]
 
 #### 2분반
 

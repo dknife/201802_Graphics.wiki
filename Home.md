@@ -175,6 +175,8 @@
 
 [[임의의 축을 기준으로 특정 벡터를 임의의 각도로 회전하는 함수|rotateVaboutAxis]]
 
+[[실습 5-5-1 완성된 카메라 제어|2018_Graphics_transform_cameraMoveFinal]]
+
 #### 2분반
 
 [[실습 5-1-2 태양계 구현하기|2018_Graphics_transform_solarSystem]]

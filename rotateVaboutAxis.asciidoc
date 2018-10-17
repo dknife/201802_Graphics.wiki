@@ -1,0 +1,13 @@
+``` python
+def rotate(v, angle, axis) :
+    c = cos(angle)
+    s = sin(angle)
+    C = 1-c
+    x,y,z = axis[0], axis[1], axis[2]
+
+    R1 = np.array([x*x*C+c, x*y*C - z*s, x*z*C+y*s])
+    R2 = np.array([y*x*C+z*s, y*y*C+c, y*z*C-x*s])
+    R3 = np.array([z*x*C-y*s, z*y*C+x*s, z*z*C+c])
+
+    return np.array([R1.dot(v), R2.dot(v), R3.dot(v)])
+```

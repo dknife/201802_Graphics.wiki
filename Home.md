@@ -206,6 +206,13 @@
 
 [[실습 6-7-2 조명을 받는 물체 그리기 - 이건 왜 안 될까요?|201802_Graphics_Normal]]
 
+### 실습 7 메시
+
+데이터:
+
+메시 1 <a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/cloth.txt">옷 모델 메시</a>
+
+메시 2 <a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/complex.txt">마네킹 메시</a>
 
 #### 강의노트
 

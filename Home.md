@@ -166,11 +166,11 @@
 
 [[실습 5-1-1 태양계 구현하기|2018_Graphics_transform_solarSystem]]
 
-
 [[실습 5-2-1 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
 
-
 [[실습 5-3-1 간단한 카메라 이동 (numpy 없이)|2018_Graphics_transform_cameraMove]]
+
+[[실습 5-4-1 전후좌우 카메라 이동 (numpy 활용)|2018_Graphics_transform_cameraMove2]]
 
 
 #### 2분반

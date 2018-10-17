@@ -161,6 +161,12 @@
 
 ### 실습 5 - OpenGL 변환의 이해 > 태양계 구현
 
+
+#### 1분반
+
+[[실습 5-1-1 태양계 구현하기|2018_Graphics_transform_solarSystem]]
+
+
 #### 2분반
 
 [[실습 5-1-2 태양계 구현하기|2018_Graphics_transform_solarSystem]]

@@ -214,6 +214,11 @@
 
 메시 2 <a href="https://raw.githubusercontent.com/dknife/Graphics2017/master/ExCode/Mesh/complex.txt">마네킹 메시</a>
 
+#### 2분반
+
+[[실습 7-1-2 법선 설정하기 기초|201802_Graphics_NormalBasic]]
+
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)

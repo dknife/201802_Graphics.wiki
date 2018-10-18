@@ -220,6 +220,8 @@
 
 [[실습 7-2-2 법선 계산하기|201802_Graphics_NormalComputation]]
 
+[[실습 7-3-2 부드러운 면을 그리기 위한 법선 계산|201802_Graphics_NormalSmooth]]
+
 
 #### 강의노트
 

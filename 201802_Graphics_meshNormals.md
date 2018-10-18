@@ -200,3 +200,16 @@ def main(arg) :
 if __name__ == "__main__" :
     main(sys.argv)
 ```
+
+
+### better rendering
+``` python
+    def drawBuffer(self):
+        glEnableClientState(GL_VERTEX_ARRAY);
+        glEnableClientState(GL_NORMAL_ARRAY);
+        glVertexPointer(3, GL_FLOAT, 0, self.verts);
+        glNormalPointer(GL_FLOAT, 0, self.norms)
+        glDrawElements(GL_TRIANGLES, len(self.faces), GL_UNSIGNED_INT, self.faces);
+
+        glDisableClientState(GL_NORMAL_ARRAY)
+```

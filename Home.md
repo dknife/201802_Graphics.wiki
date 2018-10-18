@@ -218,6 +218,8 @@
 
 [[실습 7-1-2 법선 설정하기 기초|201802_Graphics_NormalBasic]]
 
+[[실습 7-2-2 법선 계산하기|201802_Graphics_NormalComputation]]
+
 
 #### 강의노트
 

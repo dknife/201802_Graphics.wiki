@@ -65,7 +65,7 @@ def myReshape(w, h) :
 
 
 def myDisplay():
-    global time, l_position
+    global time, l_position0, l_position1
 
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()

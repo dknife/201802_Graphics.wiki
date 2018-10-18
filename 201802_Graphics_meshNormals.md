@@ -202,7 +202,7 @@ if __name__ == "__main__" :
 ```
 
 
-### better rendering
+### better rendering method
 ``` python
     def drawBuffer(self):
         glEnableClientState(GL_VERTEX_ARRAY);

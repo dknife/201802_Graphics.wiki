@@ -94,52 +94,6 @@ def myReshape(w, h) :
     glViewport(0, 0, w, h)
 
 
-def drawTris():
-
-    v1 = np.array([0, 1, -1])
-    v2 = np.array([-1, 0, 0])
-    v3 = np.array([0, 1,  1])
-    v4 = np.array([1,0,0])
-
-    u = v2 - v1
-    v = v3 - v1
-    Nleft = np.cross(u, v)
-
-    u = v3 - v1
-    v = v4 - v1
-    Nright = np.cross(u, v)
-
-
-    n1 = Nleft + Nright
-    n2 = Nleft
-    n3 = Nleft + Nright
-    n4 = Nright
-
-    # 정규화
-    n1 = n1 / np.linalg.norm(n1)
-    n2 = n2 / np.linalg.norm(n2)
-    n3 = n3 / np.linalg.norm(n3)
-    n4 = n4 / np.linalg.norm(n4)
-
-
-    glBegin(GL_TRIANGLES)
-
-    glNormal3fv(n1)
-    glVertex3fv(v1)
-    glNormal3fv(n2)
-    glVertex3fv(v2)
-    glNormal3fv(n3)
-    glVertex3fv(v3)
-
-
-    glNormal3fv(n1)
-    glVertex3fv(v1)
-    glNormal3fv(n3)
-    glVertex3fv(v3)
-    glNormal3fv(n4)
-    glVertex3fv(v4)
-
-    glEnd()
 
 def myDisplay():
     global time, l_position
@@ -154,9 +108,6 @@ def myDisplay():
 
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
 
-
-
-    drawTris()
 
     glFlush()
 

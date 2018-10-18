@@ -5,7 +5,7 @@ from OpenGL.GL import *
 
 from math import *
 
-l_position= [10.0, 5.0, 10.0, 1.0]
+l_position= [1.0, 1.0, 1.0, 0.0]
 time = 0.0
 
 def setLightPosition() :
@@ -67,11 +67,6 @@ def myDisplay():
 
     time += 0.01
 
-    l_position[0] = 1.0 #*sin(time)
-    l_position[1] = 1.0
-    l_position[2] = 1.0
-    l_position[3] = 0.0
-
     setLightPosition()
 
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
@@ -115,5 +110,6 @@ def main(arg) :
 
 if __name__ == "__main__" :
     main(sys.argv)
+
 
 ```

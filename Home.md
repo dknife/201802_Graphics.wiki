@@ -200,7 +200,7 @@
 
 [[실습 6-4-1 점광원의 이동|201802_Graphics_lightingBasics04]]
 
-[[실습 6-5-1 방향광원의 이동|201802_Graphics_lightingBasics05]
+[[실습 6-5-1 방향광원의 이동|201802_Graphics_lightingBasics05]]
 
 #### 2분반
 

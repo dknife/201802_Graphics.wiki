@@ -206,6 +206,8 @@
 
 [[실습 6-7-1 두 개의 집중광원|201802_Graphics_lightingBasics07]]
 
+[[실습 6-6-1 제대로 그려지지 않는 모델|201802_Graphics_noNormal]]
+
 #### 2분반
 
 [[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]

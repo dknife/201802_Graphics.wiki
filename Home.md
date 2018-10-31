@@ -202,6 +202,10 @@
 
 [[실습 6-5-1 방향광원의 이동|201802_Graphics_lightingBasics05]]
 
+[[실습 6-6-1 집중광원의 사용|201802_Graphics_lightingBasics06]]
+
+[[실습 6-6-1 두 개의 집중광원|201802_Graphics_lightingBasics07]]
+
 #### 2분반
 
 [[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]

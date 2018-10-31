@@ -5,7 +5,7 @@ from OpenGL.GL import *
 
 from math import *
 
-l_position = [3,3,0,1]
+l_position = [3,0,0,1]
 
 def setLightPosition() :
     global l_position
@@ -13,16 +13,24 @@ def setLightPosition() :
 
 def setLightAndMaterial() :
     # 조명의 색
+    l_a = [0.3, 0.05, 0.0, 1.0]
     l_d = [1,1,1,1]
     l_s = [1,1,1,1]
     # 재질의 색
-    m_d = [1,1,1,1]
+    m_a = [1, 1, 1, 1.0]
+    m_d = [1,1,0.3,1]
     m_s = [1,1,1,1]
+    m_sh= 127.0
 
+
+    glLightfv(GL_LIGHT0, GL_AMBIENT, l_a)
     glLightfv(GL_LIGHT0, GL_DIFFUSE, l_d)
     glLightfv(GL_LIGHT0, GL_SPECULAR, l_s)
+
+    glMaterialfv(GL_FRONT, GL_AMBIENT, m_a)
     glMaterialfv(GL_FRONT, GL_DIFFUSE, m_d)
     glMaterialfv(GL_FRONT, GL_SPECULAR, m_s)
+    glMaterialf(GL_FRONT, GL_SHININESS, m_sh)
 
 
 
@@ -60,6 +68,8 @@ def GLinit() :
     # clear color setting
     glClearColor(0, 0, 0, 1)
     glEnable(GL_DEPTH_TEST)
+    glEnable(GL_LIGHTING)
+    glEnable(GL_LIGHT0)
     setLightAndMaterial()
 
 

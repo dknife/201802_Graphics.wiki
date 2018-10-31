@@ -1,0 +1,147 @@
+``` python
+
+from OpenGL.GLUT import *
+from OpenGL.GLU import *
+from OpenGL.GL import *
+
+from math import *
+
+l_position0 = [0,0,3,1]
+l_position1 = [0,0,3,1]
+
+time = 0.0
+
+def setLightPosition() :
+    global l_position0, l_position1
+
+    glLightfv(GL_LIGHT0, GL_POSITION, l_position0)
+    glLightfv(GL_LIGHT0, GL_SPOT_DIRECTION,
+              [-l_position0[0],
+               -l_position0[1],
+               -l_position0[2]])
+
+    glLightfv(GL_LIGHT1, GL_POSITION, l_position1)
+    glLightfv(GL_LIGHT1, GL_SPOT_DIRECTION,
+              [-l_position1[0],
+               -l_position1[1],
+               -l_position1[2]])
+
+
+def setLightAndMaterial() :
+    global l_positon
+
+    # 조명의 색
+    l_a = [0.0, 0.0, 0.0, 1.0]
+
+    l0_d = [0.0, 1.0, 0.5, 1]
+    l1_d = [1.0, 0.0, 0.5, 1]
+
+    l_s = [1,1,1,1]
+    l_cutoff = 40.0
+
+    # 재질의 색
+    m_a = [0, 0, 0, 1.0]
+    m_d = [1,1,1,1]
+    m_s = [1,1,1,1]
+    m_sh= 127.0
+
+
+    glLightfv(GL_LIGHT0, GL_AMBIENT, l_a)
+    glLightfv(GL_LIGHT0, GL_DIFFUSE, l0_d)
+    glLightfv(GL_LIGHT0, GL_SPECULAR, l_s)
+    glLightf(GL_LIGHT0, GL_SPOT_CUTOFF, l_cutoff)
+    glLightf(GL_LIGHT0, GL_SPOT_EXPONENT, 12.0)
+    glLightf(GL_LIGHT0, GL_LINEAR_ATTENUATION, 0.1)
+    glLightf(GL_LIGHT0, GL_QUADRATIC_ATTENUATION, 0.01)
+
+
+    glLightfv(GL_LIGHT1, GL_AMBIENT, l_a)
+    glLightfv(GL_LIGHT1, GL_DIFFUSE, l1_d)
+    glLightfv(GL_LIGHT1, GL_SPECULAR, l_s)
+    glLightf(GL_LIGHT1, GL_SPOT_CUTOFF, l_cutoff)
+    glLightf(GL_LIGHT1, GL_SPOT_EXPONENT, 12.0)
+    glLightf(GL_LIGHT1, GL_LINEAR_ATTENUATION, 0.1)
+    glLightf(GL_LIGHT1, GL_QUADRATIC_ATTENUATION, 0.01)
+
+
+    glMaterialfv(GL_FRONT, GL_AMBIENT, m_a)
+    glMaterialfv(GL_FRONT, GL_DIFFUSE, m_d)
+    glMaterialfv(GL_FRONT, GL_SPECULAR, m_s)
+    glMaterialf(GL_FRONT, GL_SHININESS, m_sh)
+
+
+
+def myReshape(w, h) :
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    gluPerspective(60, aspRatio, 0.1, 100)
+    glViewport(0, 0, w, h)
+
+
+
+def myDisplay():
+    global time, l_position0, l_position1
+
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+    gluLookAt(0,0,10, 0,0,0, 0,1,0)
+
+    time += 0.01
+    l_position0[0] = 5 * sin(time)
+    l_position0[1] = 5 * cos(5.0*time)
+
+    l_position1[0] = -l_position0[1]
+    l_position1[1] = -l_position0[1]
+
+
+    setLightPosition() # spot direction도 잡힘
+
+
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+
+    for i in range(-5,6):
+        for j in range(-5,6) :
+            glPushMatrix()
+            glTranslatef(float(i), float(j), 0.0)
+            glutSolidSphere(0.5, 30,30)
+            glPopMatrix()
+
+    glFlush()
+
+    return
+
+def GLinit() :
+    # clear color setting
+    glClearColor(0, 0, 0, 1)
+    glEnable(GL_DEPTH_TEST)
+    glEnable(GL_LIGHTING)
+    glEnable(GL_LIGHT0)
+    glEnable(GL_LIGHT1)
+    setLightAndMaterial()
+
+
+def main(arg) :
+    # opengl glut initialization
+    glutInit(arg)
+
+    # window setting
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
+    glutInitWindowSize(512,512)
+    glutInitWindowPosition(100, 100)
+    glutCreateWindow(b"Let There Be Light")
+
+    GLinit()
+
+    glutReshapeFunc(myReshape)
+    glutDisplayFunc(myDisplay)
+    glutIdleFunc(myDisplay)
+
+    glutMainLoop()
+
+
+if __name__ == "__main__" :
+    main(sys.argv)
+
+```

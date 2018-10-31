@@ -198,6 +198,10 @@
 
 [[실습 6-3-1 조명의 이동 관찰을 위한 환경|201802_Graphics_lightingBasics03]]
 
+[[실습 6-4-1 점광원의 이동|201802_Graphics_lightingBasics04]]
+
+[[실습 6-4-1 방향광원의 이동|201802_Graphics_lightingBasics05]
+
 #### 2분반
 
 [[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]

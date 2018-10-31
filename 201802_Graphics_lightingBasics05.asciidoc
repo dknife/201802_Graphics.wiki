@@ -56,10 +56,6 @@ def myDisplay():
     time += 0.003
     l_position[0] = 5 * sin(time)
     l_position[1] = 5 * cos(3.0*time)
-    if l_position[1] > 0 :
-        l_position[3] = 1.0
-    else :
-        l_position[3] = 0.0
 
     setLightPosition()
 

@@ -1,0 +1,106 @@
+``` python
+from OpenGL.GLUT import *
+from OpenGL.GLU import *
+from OpenGL.GL import *
+
+from math import *
+
+l_position = [0,0,3,1]
+time = 0.0
+
+def setLightPosition() :
+    global l_position
+    glLightfv(GL_LIGHT0, GL_POSITION, l_position)
+
+def setLightAndMaterial() :
+    # 조명의 색
+    l_a = [0.0, 0.0, 0.0, 1.0]
+    l_d = [1,1,1,1]
+    l_s = [1,1,1,1]
+    # 재질의 색
+    m_a = [0, 0, 0, 1.0]
+    m_d = [1,1,0.3,1]
+    m_s = [1,1,1,1]
+    m_sh= 127.0
+
+
+    glLightfv(GL_LIGHT0, GL_AMBIENT, l_a)
+    glLightfv(GL_LIGHT0, GL_DIFFUSE, l_d)
+    glLightfv(GL_LIGHT0, GL_SPECULAR, l_s)
+
+    glMaterialfv(GL_FRONT, GL_AMBIENT, m_a)
+    glMaterialfv(GL_FRONT, GL_DIFFUSE, m_d)
+    glMaterialfv(GL_FRONT, GL_SPECULAR, m_s)
+    glMaterialf(GL_FRONT, GL_SHININESS, m_sh)
+
+
+
+
+
+def myReshape(w, h) :
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    gluPerspective(60, aspRatio, 0.1, 100)
+    glViewport(0, 0, w, h)
+
+
+
+def myDisplay():
+    global time, l_position
+
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+    gluLookAt(0,0,10, 0,0,0, 0,1,0)
+
+    time += 0.03
+    l_position[0] = 5*sin(time)
+
+    setLightPosition()
+
+
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+
+    for i in range(-5,6):
+        for j in range(-5,6) :
+            glPushMatrix()
+            glTranslatef(float(i), float(j), 0.0)
+            glutSolidSphere(0.5, 30,30)
+            glPopMatrix()
+
+    glFlush()
+
+    return
+
+def GLinit() :
+    # clear color setting
+    glClearColor(0, 0, 0, 1)
+    glEnable(GL_DEPTH_TEST)
+    glEnable(GL_LIGHTING)
+    glEnable(GL_LIGHT0)
+    setLightAndMaterial()
+
+
+def main(arg) :
+    # opengl glut initialization
+    glutInit(arg)
+
+    # window setting
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
+    glutInitWindowSize(512,512)
+    glutInitWindowPosition(100, 100)
+    glutCreateWindow(b"Let There Be Light")
+
+    GLinit()
+
+    glutReshapeFunc(myReshape)
+    glutDisplayFunc(myDisplay)
+    glutIdleFunc(myDisplay)
+
+    glutMainLoop()
+
+
+if __name__ == "__main__" :
+    main(sys.argv)
+```

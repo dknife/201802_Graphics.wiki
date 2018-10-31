@@ -204,7 +204,7 @@
 
 [[실습 6-6-1 집중광원의 사용|201802_Graphics_lightingBasics06]]
 
-[[실습 6-6-1 두 개의 집중광원|201802_Graphics_lightingBasics07]]
+[[실습 6-7-1 두 개의 집중광원|201802_Graphics_lightingBasics07]]
 
 #### 2분반
 

@@ -196,6 +196,8 @@
 
 [[실습 6-2-1 조명 설정을 한 상황|201802_Graphics_lightingBasics02]]
 
+[[실습 6-3-1 조명의 이동 관찰을 위한 환경|201802_Graphics_lightingBasics03]]
+
 #### 2분반
 
 [[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]

@@ -204,6 +204,12 @@ if __name__ == "__main__" :
 
 ### better rendering method
 ``` python
+
+    def drawPoints(self):
+        glEnableClientState(GL_VERTEX_ARRAY);
+        glVertexPointer(3, GL_FLOAT, 0, self.verts)
+        glDrawArrays(GL_POINTS, 0, len(self.verts))
+
     def drawBuffer(self):
         glEnableClientState(GL_VERTEX_ARRAY);
         glEnableClientState(GL_NORMAL_ARRAY);

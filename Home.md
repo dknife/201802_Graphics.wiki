@@ -246,6 +246,8 @@
 
 [Elevation 데이터](https://drive.google.com/file/d/18tL_czYSVW6bjbnYBQ29ZVFJ4qdSkBOl/view?usp=sharing)
 
+[[지형 데이터 로딩|201802_Graphics_terrain]]
+
 
 #### 강의노트
 

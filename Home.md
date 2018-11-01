@@ -244,7 +244,7 @@
 
 [[실습 7-5-2 메시 데이터 읽고 법선 계산하기|201802_Graphics_meshNormals]]
 
-[[데이터]](https://drive.google.com/file/d/18tL_czYSVW6bjbnYBQ29ZVFJ4qdSkBOl/view?usp=sharing)
+[Elevation 데이터](https://drive.google.com/file/d/18tL_czYSVW6bjbnYBQ29ZVFJ4qdSkBOl/view?usp=sharing)
 
 
 #### 강의노트

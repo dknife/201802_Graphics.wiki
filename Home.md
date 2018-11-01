@@ -250,7 +250,7 @@
 
 [[실습 7-5-2 메시 데이터 읽고 법선 계산하기|201802_Graphics_meshNormals]]
 
-[Elevation 데이터](https://drive.google.com/file/d/18tL_czYSVW6bjbnYBQ29ZVFJ4qdSkBOl/view?usp=sharing)
+[Elevation 데이터](https://drive.google.com/file/d/1p4rYeDFgOzb6ref02zdcTejsMI4x-eg_/view?usp=sharing)
 
 [[지형 데이터 로딩|201802_Graphics_terrain]]
 

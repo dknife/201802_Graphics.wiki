@@ -54,6 +54,6 @@ class Terrain :
         glEnableClientState(GL_COLOR_ARRAY)
         glVertexPointer(3, GL_FLOAT, 0, self.verts)
         glColorPointer(3, GL_FLOAT, 0, self.color)
-        glDrawArrays(GL_POINTS, 0, len(self.verts))
+        glDrawArrays(GL_POINTS, 0, self.nV)
 
 ```

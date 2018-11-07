@@ -248,6 +248,8 @@
 
 [[실습 7-4-1 법선 벡터 계산하기|201802_Graphics_NormalBasic04]]
 
+[[실습 7-5-1 정점별 법선|201802_Graphics_NormalBasic05]]
+
 
 #### 2분반
 

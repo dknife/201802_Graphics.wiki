@@ -250,6 +250,7 @@
 
 [[실습 7-5-1 정점별 법선|201802_Graphics_NormalBasic05]]
 
+[[실습 7-6-1 메시 데이터|201802_Graphics_NormalBasic06]]
 
 #### 2분반
 

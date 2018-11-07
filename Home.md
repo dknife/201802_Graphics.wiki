@@ -252,6 +252,8 @@
 
 [[실습 7-6-1 메시 데이터|201802_Graphics_NormalBasic06]]
 
+[[실습 7-7-1 복잡한 메시를 읽는 예제 - 동일한 메시 클래스|201802_Graphics_NormalBasic07]]
+
 #### 2분반
 
 [[실습 7-1-2 법선 설정하기 기초|201802_Graphics_NormalBasic]]

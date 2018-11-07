@@ -242,6 +242,8 @@
 
 [[실습 7-1-1 두 면 그리기|201802_Graphics_NormalBasic01]]
 
+[[실습 7-2-1 법선 벡터 설정하기|201802_Graphics_NormalBasic02]]
+
 
 #### 2분반
 

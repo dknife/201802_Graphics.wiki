@@ -1,0 +1,18 @@
+``` python
+def drawTris():
+
+    glBegin(GL_TRIANGLES)
+    # left tri
+    glNormal3f(-0.7, 0.7, 0)
+    glVertex3f( 0, 1, -1)
+    glVertex3f(-1, 0, 0)
+    glVertex3f( 0, 1,  1)
+
+
+    # right tri
+    glNormal3f(0.7, 0.7, 0)
+    glVertex3f(0,1,-1)
+    glVertex3f(0,1,1)
+    glVertex3f(1,0,0)
+    glEnd()
+```

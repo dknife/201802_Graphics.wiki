@@ -126,5 +126,19 @@ class QuadTerrain :
     def drawMesh(self):
         return
 
+```
 
+### camera setting
+``` python
+terrain = QuadTerrain.QuadTerrain()
+terrain.load("data.txt")
+
+
+x = (terrain.Mx + terrain.mx) / 2.0
+y = (terrain.My + terrain.my) / 2.0
+z = (terrain.Mz + terrain.mz) / 2.0
+dx = terrain.Mx - terrain.mx
+loc = np.array([dx * 0.5, terrain.My * 3, dx * 0.5])
+tar, up = np.array([0.,0.,0.]), np.array([0.,1.,0.])
+myCam = Camera.Camera(loc, tar, up)
 ```

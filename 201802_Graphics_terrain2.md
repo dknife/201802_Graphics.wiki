@@ -113,6 +113,7 @@ class QuadTerrain :
 
 
     def drawPoints(self):
+        glEnable(GL_COLOR_MATERIAL)
         glPointSize(3)
         glEnableClientState(GL_VERTEX_ARRAY)
         glEnableClientState(GL_COLOR_ARRAY)

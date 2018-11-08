@@ -128,7 +128,17 @@ class QuadTerrain :
 
 ```
 
-### camera setting
+### camera setting : lens
+``` python
+def myReshape(w, h):
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    myCam.setLens(60., aspRatio, 1., 1000000.)
+    myCam.applyLens()
+    glViewport(0, 0, w, h)
+```
+### camera setting : position
 ``` python
 terrain = QuadTerrain.QuadTerrain()
 terrain.load("data.txt")

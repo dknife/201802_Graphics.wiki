@@ -142,3 +142,10 @@ loc = np.array([dx * 0.5, terrain.My * 3, dx * 0.5])
 tar, up = np.array([0.,0.,0.]), np.array([0.,1.,0.])
 myCam = Camera.Camera(loc, tar, up)
 ```
+
+### rendering mesh
+``` python
+    glTranslatef(-x, -y, -z)
+    setLightPosition()
+    terrain.drawMesh()
+```

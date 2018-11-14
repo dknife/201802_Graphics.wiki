@@ -260,6 +260,9 @@
 
 [[실습 7-9-1 Per-vertex Normal (느린 버전)|201802_Graphics_pVNormal]]
 
+[Elevation 데이터](https://drive.google.com/file/d/1p4rYeDFgOzb6ref02zdcTejsMI4x-eg_/view?usp=sharing)
+
+
 #### 2분반
 
 [[실습 7-1-2 법선 설정하기 기초|201802_Graphics_NormalBasic]]

@@ -86,13 +86,6 @@ class Mesh :
             glVertex3fv(v2)
             glEnd()
 
-
-    def drawPointsBuffer(self):
-        glDisable(GL_LIGHTING)
-        glEnableClientState(GL_VERTEX_ARRAY);
-        glVertexPointer(3, GL_FLOAT, 0, self.verts)
-        glDrawArrays(GL_POINTS, 0, len(self.verts))
-        glEnable(GL_LIGHTING)
 ```
 
 ### main.py

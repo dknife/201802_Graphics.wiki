@@ -260,6 +260,8 @@
 
 [[실습 7-9-1 Per-vertex Normal (느린 버전)|201802_Graphics_pVNormal]]
 
+[[실습 7-10-1 Per-vertex Normal (빠른 버전 - glDrawElements)|201802_Graphics_pVNormal2]]
+
 [Elevation 데이터](https://drive.google.com/file/d/1p4rYeDFgOzb6ref02zdcTejsMI4x-eg_/view?usp=sharing)
 
 

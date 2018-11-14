@@ -283,6 +283,8 @@
 [[지형 데이터 로딩|201802_Graphics_terrain]]
 
 [[지행 데이터 로딩 2|201802_Graphics_terrain2]]
+
+
 #### 강의노트
 
 [강의 1 그래픽스 소개](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec2_GraphicsIntro.pdf)
@@ -296,3 +298,5 @@
 [강의 5 조명](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec6_OGLLightingA.pdf)
 
 [강의 6 메시](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec7_OGLLightingB.pdf)
+
+[강의 7 텍스처](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)

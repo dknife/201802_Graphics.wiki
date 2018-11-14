@@ -264,6 +264,7 @@
 
 [Elevation 데이터](https://drive.google.com/file/d/1p4rYeDFgOzb6ref02zdcTejsMI4x-eg_/view?usp=sharing)
 
+[[실습 7-11-1 지형 데이터 읽기|201802_Graphics_terrainLoad]]
 
 #### 2분반
 

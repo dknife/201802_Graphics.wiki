@@ -54,3 +54,113 @@ class Terrain :
         glEnable(GL_LIGHTING)
 
 ```
+
+### main.py
+``` python
+from OpenGL.GLUT import *
+from OpenGL.GLU import *
+from OpenGL.GL import *
+
+from math import *
+import numpy as np
+
+import Terrain
+
+myTerrain = Terrain.Terrain()
+myTerrain.load("data.txt")
+
+
+l_position= [1.0, 1.0, 1.0, 0.0]
+time = 0.0
+
+def setLightPosition() :
+    global l_position
+
+    glLightfv(GL_LIGHT0, GL_POSITION, l_position)
+
+
+def setLightAndMaterial():
+    l_ambient  = [0.0, 0.0, 0.0]
+    l_diffuse  = [1.0, 1.0, 1.0]
+    l_specular = [1.0, 1.0, 1.0]
+
+    m_ambient  = [1.0, 1.0, 1.0]
+    m_diffuse  = [0.0, 0.0, 0.0]
+    m_specular = [1.0, 1.0, 1.0]
+    m_shine    = [8.0]
+
+    # Light Setting
+    glLightfv(GL_LIGHT0, GL_AMBIENT, l_ambient)
+    glLightfv(GL_LIGHT0, GL_DIFFUSE, l_diffuse)
+    glLightfv(GL_LIGHT0, GL_SPECULAR, l_specular)
+
+    glMaterialfv(GL_FRONT, GL_AMBIENT, m_ambient)
+    glMaterialfv(GL_FRONT, GL_DIFFUSE, m_diffuse)
+    glMaterialfv(GL_FRONT, GL_SPECULAR, m_specular)
+    glMaterialfv(GL_FRONT, GL_SHININESS, m_shine)
+
+
+def myReshape(w, h) :
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    gluPerspective(60, aspRatio, 1.0, 1000000)
+    glViewport(0, 0, w, h)
+
+
+
+def myDisplay():
+
+    global time
+
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+
+    gluLookAt(myTerrain.Mx, myTerrain.My * 3, myTerrain.Mz,
+              myTerrain.midX, myTerrain.midY, myTerrain.midZ, 0,1,0)
+
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+
+    setLightPosition()
+
+    myTerrain.drawPoints()
+
+
+    glFlush()
+
+    return
+
+def GLInit() :
+    # clear color setting
+    glClearColor(0, 0, 0, 1)
+    glEnable(GL_DEPTH_TEST)
+    glEnable(GL_COLOR_MATERIAL)
+    glEnable(GL_LIGHTING)
+    glEnable(GL_LIGHT0)
+
+    setLightAndMaterial()
+
+def main(arg) :
+    # opengl glut initialization
+    glutInit(arg)
+
+    # window setting
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
+    glutInitWindowSize(600,600)
+    glutInitWindowPosition(100, 100)
+    glutCreateWindow(b"Let There Be Light")
+
+    GLInit()
+
+    glutReshapeFunc(myReshape)
+    glutDisplayFunc(myDisplay)
+    glutIdleFunc(myDisplay)
+
+    glutMainLoop()
+
+
+if __name__ == "__main__" :
+    main(sys.argv)
+
+```

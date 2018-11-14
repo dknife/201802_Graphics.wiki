@@ -258,6 +258,8 @@
 
 [[실습 7-8-1 glDrawArrays를 이용한 빠른 포인트 렌더링 + 법선 벡터 계산을 한 flat shading (느린 버전)|201802_Graphics_buffer08]]
 
+[[실습 7-9-1 Per-vertex Normal (느린 버전)|201802_Graphics_pVNormal]]
+
 #### 2분반
 
 [[실습 7-1-2 법선 설정하기 기초|201802_Graphics_NormalBasic]]

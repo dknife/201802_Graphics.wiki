@@ -67,6 +67,8 @@
 
 [[실습 7-3-2 텍스처 매핑 옵션 변경|201802_Graphics_textureBasic03]]
 
+[[실습 7-4-2 텍스처 매핑 옵션 변경 2|201802_Graphics_textureBasic04]]
+
 ### 실습 7 메시
 
 데이터:

@@ -73,7 +73,9 @@
 
 [[실습 7-6-2 두 개의 객체에 매핑하기|201802_Graphics_textureBasic06]]
 
-[[실습 7-7-2 두 개의 객체에 서로 다른 텍스처 매핑하기|201802_Graphics_textureBasic07]]
+[[실습 7-7-2 두 개의 객체에 서로 다른 텍스처 매핑하기 - 절대 해서는 안 될 방법|201802_Graphics_textureBasic07]]
+
+[[실습 7-8-2 두 개의 객체에 서로 다른 텍스처 매핑하기|201802_Graphics_textureBasic08]]
 
 ### 실습 7 메시
 

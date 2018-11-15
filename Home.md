@@ -71,6 +71,10 @@
 
 [[실습 7-5-2 이미지 읽어 매핑하기|201802_Graphics_textureBasic05]]
 
+[[실습 7-6-2 두 개의 객체에 매핑하기|201802_Graphics_textureBasic06]]
+
+[[실습 7-7-2 두 개의 객체에 서로 다른 텍스처 매핑하기|201802_Graphics_textureBasic07]]
+
 ### 실습 7 메시
 
 데이터:

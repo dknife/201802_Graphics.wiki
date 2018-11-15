@@ -56,181 +56,6 @@
 
 #### 실습
 
-### 실습 1 - 환경 구축
-
-[[실습 1-1 그래픽스 실행 환경 테스트|Graphics_Test]] 
-
-[[실습 1-2 파이선 프로그래밍 기초|2018_Graphics_pythonBasics]] 
-
-### 실습 2 - OpenGL 시작
-
-[[실습 2-1 GLUT을 이용한 윈도 생성|2018_Graphics_glutwindow]] 
-
-[[실습 2-2 GLUT MainLoop과 display callback 등록|2018_Graphics_mainloop]] 
-
-##### 분반 1
-
-[[실습 2-3-1 Primitive를 이용한 그리기 시작|2018_Graphics_primitive]] 
-
-[[실습 2-4-1 Primitive를 이용한 풍경 그리기|2018_Graphics_scene]] 
-
-[[실습 2-5-1 별 그리기|2018_Graphics_scenewithStars]] 
-
-##### 분반 2
-
-[[실습 2-3-2 Primitive를 이용한 그리기 시작|2018_Graphics_primitive02]] 
-
-[[실습 2-4-2 Primitive를 이용한 풍경 그리기|2018_Graphics_scene02]] 
-
-[[실습 2-5-2 N-gon 그리기 / 원 그리기|2018_Graphics_scene02B]]
-
-[[실습 2-6-2 별 그리기 / 원 그리기|2018_Graphics_Bintang02]]
-
-### 실습 3 - OpenGL 행렬의 이해
-
-#### 1분반
-
-[[실습 3-1 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix]]
-
-[[실습 3-2 idle 함수를 이용한 물체 회전 애니메이션 (원근없음)|2018_Graphics_ani]]
-
-[[실습 3-3 Camera Zoom-in/out|2018_Graphics_zoominout]]
-
-[[실습 3-4 화면 크기 변경 - ortho|2018_Graphics_reshape]]
-
-[[실습 3-4 화면 크기 변경 - gluPerspective|2018_Graphics_reshapeP]]
-
-[[실습 3-5 3차원 객체의 서로 가림 문제 - |2018_Graphics_occlusionProblem]]
-
-[[실습 3-5 3차원 객체의 서로 가림 문제 해결|2018_Graphics_occlusionProblemSolved]]
-
-#### 2분반
-
-[[실습 3-1-2 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix02]]
-
-[[실습 3-2-2 물체 애니메이션과 gluPerspective 사용 (원근 표현)|2018_Graphics_projection02]]
-
-[[실습 3-2-3 gluPerspective를 사용한 zoom-in/out (keyboard) |2018_Graphics_zoom02]]
-
-[[실습 3-2-4 그림의 왜곡이 발생하는 프로젝션 상태 |2018_Graphics_distortion02]]
-
-[[실습 3-2-4 Reshape 이벤트의 처리|2018_Graphics_reshape02]]
-
-[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - ortho|2018_Graphics_reshapeUpdated02]]
-
-[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - perspective|2018_Graphics_reshapeUpdated02B]]
-
-[[실습 3-2-6 깊이버퍼의 사용|2018_Graphics_depthBuffer02]]
-
-[[실습 3-2-7 카메라 조작|2018_Graphics_cameraMove02]]
-
-### 실습 4 - OpenGL 변환의 이해
-
-#### 1분반
-
-[[실습 4-1-1 변환 실험을 위한 기본 코드|201801_Graphics_transform_basics]]
-
-[[실습 4-1-2 이동과 회전 변환 복합 적용|201801_Graphics_transform_translateRotate]]
-
-[[실습 4-1-3 복잡한 변환 누적|201801_Graphics_transform_translateRotateComplex]]
-
-[[실습 4-1-4 지역좌표계 중심으로 사고하기|201801_Graphics_transform_localCoord]]
-
-[[실습 4-1-5 행렬 스택 활용하기|201801_Graphics_transform_matrixStack]]
-
-[[실습 4-1-6 로봇 팔 기본 객체|201801_Graphics_transform_robotBasic]]
-
-[[실습 4-1-7 관절 구현|201801_Graphics_transform_robotjoint]]
-
-[[실습 4-1-8 계층적 구조를 가진 로봇 팔 구현|201801_Graphics_transform_robotArmHierarchical]]
-
-[[실습 4-1-9 태양계 - 태양만 있는 코드|201801_Graphics_transform_solarSystem]]
-
-[[실습 4-1-10 태양계 - 간단한 태양계|201801_Graphics_transform_solarSystem2]]
-
-
-#### 2분반
-
-[[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]
-
-[[실습 4-2-2 이동 변환 적용|2018_Graphics_transform_translate]]
-
-[[실습 4-3-2 이동과 회전 복합 변환|2018_Graphics_transform_translateAndRotate]]
-
-[[실습 4-4-2 지역좌표계 / 행렬스택|2018_Graphics_transform_matrixStack]]
-
-[[실습 4-5-2 크기변경|2018_Graphics_transform_scale]]
-
-[[실습 4-6-2 로봇팔(크기변경이 포함된 누적 변환)|2018_Graphics_transform_accum_scale]]
-
-[[실습 4-7-2 간단한 계층적 모델링으로 구현된 로봇의 손|2018_Graphics_transform_robotHand]]
-
-[[실습 4-8-2 태양과 지구, 달|2018_Graphics_transform_simpleSolarSystem]]
-
-
-### 실습 5 - OpenGL 변환의 이해 > 태양계 구현
-
-
-#### 1분반
-
-[[실습 5-1-1 태양계 구현하기|2018_Graphics_transform_solarSystem]]
-
-[[실습 5-2-1 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
-
-[[실습 5-3-1 간단한 카메라 이동 (numpy 없이)|2018_Graphics_transform_cameraMove]]
-
-[[실습 5-4-1 전후좌우 카메라 이동 (numpy 활용)|2018_Graphics_transform_cameraMove2]]
-
-[[임의의 축을 기준으로 특정 벡터를 임의의 각도로 회전하는 함수|rotateVaboutAxis]]
-
-[[실습 5-5-1 완성된 카메라 제어|2018_Graphics_transform_cameraMoveFinal]]
-
-#### 2분반
-
-[[실습 5-1-2 태양계 구현하기|2018_Graphics_transform_solarSystem]]
-
-[[실습 5-2-2 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
-
-[[실습 5-3-2 태양계 내에서 카메라 조작|2018_Graphics_transform_solarSystem3Cam]]
-
-[[실습 5-4-2 태양계 내에서 카메라 조작 (회전)|2018_Graphics_transform_solarSystem3CamRot]]
-
-
-### 실습 6 - 조명의 이해
-
-#### 1분반
-
-[[실습 6-1-1 조명이 없는 환경|201802_Graphics_lightingBasics01]]
-
-[[실습 6-2-1 조명 설정을 한 상황|201802_Graphics_lightingBasics02]]
-
-[[실습 6-3-1 조명의 이동 관찰을 위한 환경|201802_Graphics_lightingBasics03]]
-
-[[실습 6-4-1 점광원의 이동|201802_Graphics_lightingBasics04]]
-
-[[실습 6-5-1 방향광원의 이동|201802_Graphics_lightingBasics05]]
-
-[[실습 6-6-1 집중광원의 사용|201802_Graphics_lightingBasics06]]
-
-[[실습 6-7-1 두 개의 집중광원|201802_Graphics_lightingBasics07]]
-
-[[실습 6-6-1 제대로 그려지지 않는 모델|201802_Graphics_noNormal]]
-
-#### 2분반
-
-[[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]
-
-[[실습 6-2-2 조명 사용|201802_Graphics_lightingFirst]]
-
-[[실습 6-3-2 조명, 재질 색상 조절|201802_Graphics_lightingSecond]]
-
-[[실습 6-4-2 점광원 이동 관찰 + 방향광원 |201802_Graphics_pointLight]]
-
-[[실습 6-5-2 spotlight |201802_Graphics_spotLight]]
-
-[[실습 6-6-2 두 개의 spotlight |201802_Graphics_spotLight2]]
-
-[[실습 6-7-2 조명을 받는 물체 그리기 - 이건 왜 안 될까요?|201802_Graphics_Normal]]
 
 ### 실습 7 메시
 
@@ -283,6 +108,187 @@
 [[지형 데이터 로딩|201802_Graphics_terrain]]
 
 [[지행 데이터 로딩 2|201802_Graphics_terrain2]]
+
+### 실습 6 - 조명의 이해
+
+#### 1분반
+
+[[실습 6-1-1 조명이 없는 환경|201802_Graphics_lightingBasics01]]
+
+[[실습 6-2-1 조명 설정을 한 상황|201802_Graphics_lightingBasics02]]
+
+[[실습 6-3-1 조명의 이동 관찰을 위한 환경|201802_Graphics_lightingBasics03]]
+
+[[실습 6-4-1 점광원의 이동|201802_Graphics_lightingBasics04]]
+
+[[실습 6-5-1 방향광원의 이동|201802_Graphics_lightingBasics05]]
+
+[[실습 6-6-1 집중광원의 사용|201802_Graphics_lightingBasics06]]
+
+[[실습 6-7-1 두 개의 집중광원|201802_Graphics_lightingBasics07]]
+
+[[실습 6-6-1 제대로 그려지지 않는 모델|201802_Graphics_noNormal]]
+
+#### 2분반
+
+[[실습 6-1-2 조명을 추가하기 전|201802_Graphics_lightingBasics]]
+
+[[실습 6-2-2 조명 사용|201802_Graphics_lightingFirst]]
+
+[[실습 6-3-2 조명, 재질 색상 조절|201802_Graphics_lightingSecond]]
+
+[[실습 6-4-2 점광원 이동 관찰 + 방향광원 |201802_Graphics_pointLight]]
+
+[[실습 6-5-2 spotlight |201802_Graphics_spotLight]]
+
+[[실습 6-6-2 두 개의 spotlight |201802_Graphics_spotLight2]]
+
+[[실습 6-7-2 조명을 받는 물체 그리기 - 이건 왜 안 될까요?|201802_Graphics_Normal]]
+
+### 실습 5 - OpenGL 변환의 이해 > 태양계 구현
+
+
+#### 1분반
+
+[[실습 5-1-1 태양계 구현하기|2018_Graphics_transform_solarSystem]]
+
+[[실습 5-2-1 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
+
+[[실습 5-3-1 간단한 카메라 이동 (numpy 없이)|2018_Graphics_transform_cameraMove]]
+
+[[실습 5-4-1 전후좌우 카메라 이동 (numpy 활용)|2018_Graphics_transform_cameraMove2]]
+
+[[임의의 축을 기준으로 특정 벡터를 임의의 각도로 회전하는 함수|rotateVaboutAxis]]
+
+[[실습 5-5-1 완성된 카메라 제어|2018_Graphics_transform_cameraMoveFinal]]
+
+#### 2분반
+
+[[실습 5-1-2 태양계 구현하기|2018_Graphics_transform_solarSystem]]
+
+[[실습 5-2-2 태양계 구현하기 - 공전축 기울이기|2018_Graphics_transform_solarSystem2]]
+
+[[실습 5-3-2 태양계 내에서 카메라 조작|2018_Graphics_transform_solarSystem3Cam]]
+
+[[실습 5-4-2 태양계 내에서 카메라 조작 (회전)|2018_Graphics_transform_solarSystem3CamRot]]
+
+### 실습 4 - OpenGL 변환의 이해
+
+#### 1분반
+
+[[실습 4-1-1 변환 실험을 위한 기본 코드|201801_Graphics_transform_basics]]
+
+[[실습 4-1-2 이동과 회전 변환 복합 적용|201801_Graphics_transform_translateRotate]]
+
+[[실습 4-1-3 복잡한 변환 누적|201801_Graphics_transform_translateRotateComplex]]
+
+[[실습 4-1-4 지역좌표계 중심으로 사고하기|201801_Graphics_transform_localCoord]]
+
+[[실습 4-1-5 행렬 스택 활용하기|201801_Graphics_transform_matrixStack]]
+
+[[실습 4-1-6 로봇 팔 기본 객체|201801_Graphics_transform_robotBasic]]
+
+[[실습 4-1-7 관절 구현|201801_Graphics_transform_robotjoint]]
+
+[[실습 4-1-8 계층적 구조를 가진 로봇 팔 구현|201801_Graphics_transform_robotArmHierarchical]]
+
+[[실습 4-1-9 태양계 - 태양만 있는 코드|201801_Graphics_transform_solarSystem]]
+
+[[실습 4-1-10 태양계 - 간단한 태양계|201801_Graphics_transform_solarSystem2]]
+
+
+#### 2분반
+
+[[실습 4-1-2 변환 실험을 위한 기본 코드|2018_Graphics_transform_basics]]
+
+[[실습 4-2-2 이동 변환 적용|2018_Graphics_transform_translate]]
+
+[[실습 4-3-2 이동과 회전 복합 변환|2018_Graphics_transform_translateAndRotate]]
+
+[[실습 4-4-2 지역좌표계 / 행렬스택|2018_Graphics_transform_matrixStack]]
+
+[[실습 4-5-2 크기변경|2018_Graphics_transform_scale]]
+
+[[실습 4-6-2 로봇팔(크기변경이 포함된 누적 변환)|2018_Graphics_transform_accum_scale]]
+
+[[실습 4-7-2 간단한 계층적 모델링으로 구현된 로봇의 손|2018_Graphics_transform_robotHand]]
+
+[[실습 4-8-2 태양과 지구, 달|2018_Graphics_transform_simpleSolarSystem]]
+
+
+### 실습 3 - OpenGL 행렬의 이해
+
+#### 1분반
+
+[[실습 3-1 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix]]
+
+[[실습 3-2 idle 함수를 이용한 물체 회전 애니메이션 (원근없음)|2018_Graphics_ani]]
+
+[[실습 3-3 Camera Zoom-in/out|2018_Graphics_zoominout]]
+
+[[실습 3-4 화면 크기 변경 - ortho|2018_Graphics_reshape]]
+
+[[실습 3-4 화면 크기 변경 - gluPerspective|2018_Graphics_reshapeP]]
+
+[[실습 3-5 3차원 객체의 서로 가림 문제 - |2018_Graphics_occlusionProblem]]
+
+[[실습 3-5 3차원 객체의 서로 가림 문제 해결|2018_Graphics_occlusionProblemSolved]]
+
+#### 2분반
+
+[[실습 3-1-2 투영행렬과 모델뷰행렬 조작|2018_Graphics_matrix02]]
+
+[[실습 3-2-2 물체 애니메이션과 gluPerspective 사용 (원근 표현)|2018_Graphics_projection02]]
+
+[[실습 3-2-3 gluPerspective를 사용한 zoom-in/out (keyboard) |2018_Graphics_zoom02]]
+
+[[실습 3-2-4 그림의 왜곡이 발생하는 프로젝션 상태 |2018_Graphics_distortion02]]
+
+[[실습 3-2-4 Reshape 이벤트의 처리|2018_Graphics_reshape02]]
+
+[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - ortho|2018_Graphics_reshapeUpdated02]]
+
+[[실습 3-2-5 윈도 크기에 따른 왜곡이 없는 프로젝션 - perspective|2018_Graphics_reshapeUpdated02B]]
+
+[[실습 3-2-6 깊이버퍼의 사용|2018_Graphics_depthBuffer02]]
+
+[[실습 3-2-7 카메라 조작|2018_Graphics_cameraMove02]]
+
+
+### 실습 2 - OpenGL 시작
+
+[[실습 2-1 GLUT을 이용한 윈도 생성|2018_Graphics_glutwindow]] 
+
+[[실습 2-2 GLUT MainLoop과 display callback 등록|2018_Graphics_mainloop]] 
+
+##### 분반 1
+
+[[실습 2-3-1 Primitive를 이용한 그리기 시작|2018_Graphics_primitive]] 
+
+[[실습 2-4-1 Primitive를 이용한 풍경 그리기|2018_Graphics_scene]] 
+
+[[실습 2-5-1 별 그리기|2018_Graphics_scenewithStars]] 
+
+##### 분반 2
+
+[[실습 2-3-2 Primitive를 이용한 그리기 시작|2018_Graphics_primitive02]] 
+
+[[실습 2-4-2 Primitive를 이용한 풍경 그리기|2018_Graphics_scene02]] 
+
+[[실습 2-5-2 N-gon 그리기 / 원 그리기|2018_Graphics_scene02B]]
+
+[[실습 2-6-2 별 그리기 / 원 그리기|2018_Graphics_Bintang02]]
+
+
+
+### 실습 1 - 환경 구축
+
+[[실습 1-1 그래픽스 실행 환경 테스트|Graphics_Test]] 
+
+[[실습 1-2 파이선 프로그래밍 기초|2018_Graphics_pythonBasics]] 
+
+
+
 
 
 #### 강의노트

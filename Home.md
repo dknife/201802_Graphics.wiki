@@ -63,6 +63,8 @@
 
 [[실습 7-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]
 
+[[실습 7-2-2 텍스처 이미지 생성해 붙이기|201802_Graphics_textureBasic02]]
+
 ### 실습 7 메시
 
 데이터:

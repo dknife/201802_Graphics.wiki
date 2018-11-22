@@ -56,26 +56,32 @@
 
 ## 실습
 
+### 실습 9 텍스처 2
+
+#### 2분반
+
+[[실습 9-1-2 여러 장의 텍스처|201802_Graphics_texture2_01]]
+
 
 ### 실습 8 텍스처
 
 #### 2분반
 
-[[실습 7-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]
+[[실습 8-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]
 
-[[실습 7-2-2 텍스처 이미지 생성해 붙이기|201802_Graphics_textureBasic02]]
+[[실습 8-2-2 텍스처 이미지 생성해 붙이기|201802_Graphics_textureBasic02]]
 
-[[실습 7-3-2 텍스처 매핑 옵션 변경|201802_Graphics_textureBasic03]]
+[[실습 8-3-2 텍스처 매핑 옵션 변경|201802_Graphics_textureBasic03]]
 
-[[실습 7-4-2 텍스처 매핑 옵션 변경 2|201802_Graphics_textureBasic04]]
+[[실습 8-4-2 텍스처 매핑 옵션 변경 2|201802_Graphics_textureBasic04]]
 
-[[실습 7-5-2 이미지 읽어 매핑하기|201802_Graphics_textureBasic05]]
+[[실습 8-5-2 이미지 읽어 매핑하기|201802_Graphics_textureBasic05]]
 
-[[실습 7-6-2 두 개의 객체에 매핑하기|201802_Graphics_textureBasic06]]
+[[실습 8-6-2 두 개의 객체에 매핑하기|201802_Graphics_textureBasic06]]
 
-[[실습 7-7-2 두 개의 객체에 서로 다른 텍스처 매핑하기 - 절대 해서는 안 될 방법|201802_Graphics_textureBasic07]]
+[[실습 8-7-2 두 개의 객체에 서로 다른 텍스처 매핑하기 - 절대 해서는 안 될 방법|201802_Graphics_textureBasic07]]
 
-[[실습 7-8-2 두 개의 객체에 서로 다른 텍스처 매핑하기|201802_Graphics_textureBasic08]]
+[[실습 8-8-2 두 개의 객체에 서로 다른 텍스처 매핑하기|201802_Graphics_textureBasic08]]
 
 ### 실습 7 메시
 

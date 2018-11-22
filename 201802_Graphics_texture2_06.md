@@ -1,5 +1,4 @@
 ``` python
-
 from OpenGL.GLUT import *
 from OpenGL.GL import *
 from OpenGL.GLU import *
@@ -46,13 +45,17 @@ def drawQuad(x,y,z, angle) :
     glTranslatef(x,y,z)
     glRotatef(angle, 1,1,1)
     glBegin(GL_QUADS)
-    #glTexCoord2f(0,0)
+    glTexCoord2f(0,0)
+    glMultiTexCoord2f(GL_TEXTURE1, 0, 0)
     glVertex3fv([-1, 1, 0])
-    #glTexCoord2f(0,1)
+    glTexCoord2f(0,1)
+    glMultiTexCoord2f(GL_TEXTURE1, 0, 1)
     glVertex3fv([-1,-1, 0])
-    #glTexCoord2f(1,1)
+    glTexCoord2f(1,1)
+    glMultiTexCoord2f(GL_TEXTURE1, 1, 1)
     glVertex3fv([ 1,-1, 0])
-    #glTexCoord2f(1,0)
+    glTexCoord2f(1,0)
+    glMultiTexCoord2f(GL_TEXTURE1, 1, 0)
     glVertex3fv([ 1, 1, 0])
     glEnd()
     glPopMatrix()
@@ -78,17 +81,15 @@ def myDisplay():
 
     glActiveTexture(GL_TEXTURE0)
     glBindTexture(GL_TEXTURE_2D, texArr[0])
-    glEnable(GL_TEXTURE_GEN_S)
-    glEnable(GL_TEXTURE_GEN_T)
-    glTexGenf(GL_S, GL_TEXTURE_GEN_MODE, GL_OBJECT_LINEAR)
-    glTexGenf(GL_T, GL_TEXTURE_GEN_MODE, GL_OBJECT_LINEAR)
+    glDisable(GL_TEXTURE_GEN_S)
+    glDisable(GL_TEXTURE_GEN_T)
 
     glActiveTexture(GL_TEXTURE1)
     glBindTexture(GL_TEXTURE_2D, texArr[1])
-    glEnable(GL_TEXTURE_GEN_S)
-    glEnable(GL_TEXTURE_GEN_T)
-    glTexGenf(GL_S, GL_TEXTURE_GEN_MODE, GL_OBJECT_LINEAR)
-    glTexGenf(GL_T, GL_TEXTURE_GEN_MODE, GL_OBJECT_LINEAR)
+    glDisable(GL_TEXTURE_GEN_S)
+    glDisable(GL_TEXTURE_GEN_T)
+
+
 
     drawQuad(0,0,0, 0)
 
@@ -116,6 +117,9 @@ def GLInit() :
     glEnable(GL_LIGHTING)
     glEnable(GL_LIGHT0)
 
+    ### MEANINGLESS CALL TO AVOID "INVALID OPERATION" ERROR
+    glMultiTexCoord2f(GL_TEXTURE1, 0, 0)
+
 
 
 def main(arg) :
@@ -139,5 +143,6 @@ def main(arg) :
 
 if __name__ == "__main__" :
     main(sys.argv)
+
 
 ```

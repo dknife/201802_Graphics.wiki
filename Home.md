@@ -77,7 +77,7 @@
 
 [[실습 9-5-2 텍스처 행렬 조작|201802_Graphics_texture2_05]]
 
-[[실습 9-6-2 각 물체에 서로 다른 텍스처 행렬 적용|201802_Graphics_texture2_06]]
+[[실습 9-6-2 하나의 객체에 두 텍스처 적용 (texture stages)|201802_Graphics_texture2_06]]
 
 ### 실습 8 텍스처
 

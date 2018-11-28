@@ -1,16 +1,20 @@
-import numpy as np
+``` python
+from OpenGL.GLUT import *
+from OpenGL.GL import *
+from OpenGL.GLU import *
+
 from PIL import Image
+import numpy as np
 
-
-def loadImage(imageName) :
-    img = Image.open(imageName)
+def loadImage(fileName):
+    img = Image.open(fileName)
     img_data = np.array(list(img.getdata()), np.uint8)
-    return img.size[0], img.size[1], img_data
+    imgW, imgH = img.size[0], img.size[1]
 
-def PrepareTexture():
+    return imgW, imgH, img_data
 
-    imgW, imgH, myImage = loadImage("baboon.jpg")
-    print(imgW, imgH, myImage)
+def PrepareTexture() :
+    imgW, imgH, myImage = loadImage("texture.jpg")
 
     # texture image 생성
     glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB,
@@ -25,10 +29,9 @@ def PrepareTexture():
     glTexParameterf(GL_TEXTURE_2D,
                     GL_TEXTURE_MAG_FILTER, GL_LINEAR)
     glTexParameterf(GL_TEXTURE_2D,
-                    GL_TEXTURE_MIN_FILTER, GL_NEAREST)
+                    GL_TEXTURE_MIN_FILTER, GL_LINEAR)
     # 2d texture 매핑을 활성화
     glEnable(GL_TEXTURE_2D)
-
 
 def drawQuad() :
     glBegin(GL_QUADS)
@@ -41,3 +44,54 @@ def drawQuad() :
     glTexCoord2f(2,0)
     glVertex3fv([ 1, 1, 0])
     glEnd()
+
+def myReshape(w, h) :
+    glMatrixMode(GL_PROJECTION)
+    glLoadIdentity()
+    aspRatio = w / h
+    gluPerspective(60, aspRatio, 0.1, 10)
+    glViewport(0, 0, w, h)
+
+
+
+def myDisplay():
+
+    glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
+    glMatrixMode(GL_MODELVIEW)
+    glLoadIdentity()
+    gluLookAt(0,0,3, 0,0,0, 0,1,0)
+
+    drawQuad()
+
+    glFlush()
+
+    return
+
+def GLInit() :
+    # clear color setting
+    glClearColor(0, 0, 0, 1)
+    PrepareTexture()
+    glEnable(GL_DEPTH_TEST)
+
+def main(arg) :
+    # opengl glut initialization
+    glutInit(arg)
+
+    # window setting
+    glutInitDisplayMode(GLUT_SINGLE | GLUT_RGB | GLUT_DEPTH)
+    glutInitWindowSize(600,600)
+    glutInitWindowPosition(100, 100)
+    glutCreateWindow(b"Texture")
+
+    GLInit()
+
+    glutReshapeFunc(myReshape)
+    glutDisplayFunc(myDisplay)
+    glutIdleFunc(myDisplay)
+
+    glutMainLoop()
+
+
+if __name__ == "__main__" :
+    main(sys.argv)
+```

@@ -93,6 +93,8 @@
 
 [[실습 8-4-1 서로 다른 객체에 서로 다른 텍스처 적용|201802_Graphics01_textureBasic04]]
 
+[[실습 8-5-1 텍스처 핸들 반환하는 텍스처 읽기|201802_Graphics01_textureBasic05]]
+
 #### 2분반
 
 [[실습 8-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]

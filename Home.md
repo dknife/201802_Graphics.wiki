@@ -95,6 +95,8 @@
 
 [[실습 8-5-1 텍스처 핸들 반환하는 텍스처 읽기|201802_Graphics01_textureBasic05]]
 
+[[실습 8-6-1 마네킹 메시에 자동 텍스처 적용|201802_Graphics01_textureBasic06]]
+
 #### 2분반
 
 [[실습 8-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]

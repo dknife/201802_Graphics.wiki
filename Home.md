@@ -85,6 +85,8 @@
 
 [[실습 8-1-1 텍스처 매핑 준비|201802_Graphics01_textureBasic01]]
 
+[[실습 8-2-1 텍스처 데이터 생성|201802_Graphics01_textureBasic02]]
+
 #### 2분반
 
 [[실습 8-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]

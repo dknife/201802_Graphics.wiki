@@ -1,4 +1,4 @@
-### mesh.py
+### Mesh.py
 
 ``` python
 from OpenGL.GLUT import *

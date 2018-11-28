@@ -87,6 +87,10 @@
 
 [[실습 8-2-1 텍스처 데이터 생성|201802_Graphics01_textureBasic02]]
 
++ Pillow 패키지를 설치한다.
+
+[[실습 8-3-1 이미지 읽기|201802_Graphics01_textureBasic03]]
+
 #### 2분반
 
 [[실습 8-1-2 텍스처 매핑 준비|201802_Graphics_textureBasic01]]

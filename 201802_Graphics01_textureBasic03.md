@@ -14,7 +14,7 @@ def loadImage(fileName):
     return imgW, imgH, img_data
 
 def PrepareTexture() :
-    imgW, imgH, myImage = loadImage("texture.jpg")
+    imgW, imgH, myImage = loadImage("newspaper.jpg")
 
     # texture image 생성
     glTexImage2D(GL_TEXTURE_2D, 0, GL_RGB,
@@ -37,11 +37,11 @@ def drawQuad() :
     glBegin(GL_QUADS)
     glTexCoord2f(0,0)
     glVertex3fv([-1, 1, 0])
-    glTexCoord2f(0,2)
+    glTexCoord2f(0,1)
     glVertex3fv([-1,-1, 0])
-    glTexCoord2f(2,2)
+    glTexCoord2f(1,1)
     glVertex3fv([ 1,-1, 0])
-    glTexCoord2f(2,0)
+    glTexCoord2f(1,0)
     glVertex3fv([ 1, 1, 0])
     glEnd()
 
@@ -62,6 +62,7 @@ def myDisplay():
     gluLookAt(0,0,3, 0,0,0, 0,1,0)
 
     drawQuad()
+    glutSolidTeapot(0.75)
 
     glFlush()
 
@@ -72,6 +73,8 @@ def GLInit() :
     glClearColor(0, 0, 0, 1)
     PrepareTexture()
     glEnable(GL_DEPTH_TEST)
+    glEnable(GL_LIGHTING)
+    glEnable(GL_LIGHT0)
 
 def main(arg) :
     # opengl glut initialization

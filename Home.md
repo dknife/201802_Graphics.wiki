@@ -79,6 +79,8 @@
 
 >>  [[실습 9-4-1-c glActiveTexture 추가|201802_GraphicsClass1_texture2_04C]]
 
+>>  [[실습 9-4-1-d 다중 텍스처에 좌표 설정|201802_GraphicsClass1_texture2_04D]]
+
 
 #### 2분반
 

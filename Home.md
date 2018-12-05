@@ -81,6 +81,8 @@
 
 >>  [[실습 9-4-1-d 다중 텍스처에 좌표 설정|201802_GraphicsClass1_texture2_04D]]
 
+>>  [[실습 9-4-1-e 3 개의 텍스처 동시 적용|201802_GraphicsClass1_texture2_04E]]
+
 
 #### 2분반
 

@@ -6,9 +6,6 @@ from OpenGL.GLU import *
 import numpy as np
 from PIL import Image
 
-time = 0
-
-
 def loadImage(imageName) :
     img = Image.open(imageName)
     img_data = np.array(list(img.getdata()), np.uint8)
@@ -65,9 +62,7 @@ def myDisplay():
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
     glMatrixMode(GL_MODELVIEW)
     glLoadIdentity()
-    gluLookAt(0,0,5, 0,0,0, 0,1,0)
-
-    time += 0.1
+    gluLookAt(0,0,3, 0,0,0, 0,1,0)
 
     drawQuad(0,0,0)
 
@@ -82,8 +77,7 @@ def GLInit() :
     glClearColor(0, 0, 0, 1)
     glEnable(GL_DEPTH_TEST)
     setTexture("spheremap.jpg", GL_RGB)
-    glEnable(GL_LIGHTING)
-    glEnable(GL_LIGHT0)
+
     glEnable(GL_TEXTURE_2D)
 
 
@@ -108,5 +102,4 @@ def main(arg) :
 
 if __name__ == "__main__" :
     main(sys.argv)
-
 ```

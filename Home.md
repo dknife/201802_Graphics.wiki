@@ -75,7 +75,10 @@
 
 [[실습 9-4-1 멀티 텍스처 준비|201802_GraphicsClass1_texture2_04]]
 
->>  [[실습 9-4-1-b bindTexture 추가|201802_GraphicsClass1_texture2_04B]]
+>>  [[실습 9-4-1-b glBindTexture 추가|201802_GraphicsClass1_texture2_04B]]
+
+>>  [[실습 9-4-1-c glActiveTexture 추가|201802_GraphicsClass1_texture2_04C]]
+
 
 #### 2분반
 

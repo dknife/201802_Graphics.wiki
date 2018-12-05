@@ -75,6 +75,8 @@
 
 [[실습 9-4-1 멀티 텍스처 준비|201802_GraphicsClass1_texture2_04]]
 
+>>  [[실습 9-4-1-b bindTexture 추가|201802_GraphicsClass1_texture2_04B]]
+
 #### 2분반
 
 [[실습 9-1-2 여러 장의 텍스처|201802_Graphics_texture2_01]]

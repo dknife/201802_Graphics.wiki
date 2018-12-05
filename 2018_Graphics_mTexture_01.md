@@ -8,18 +8,13 @@ from PIL import Image
 
 time = 0
 
-nTex = 2
-texArr = None
-
 
 def loadImage(imageName) :
     img = Image.open(imageName)
     img_data = np.array(list(img.getdata()), np.uint8)
     return img.size[0], img.size[1], img_data
 
-def setTexture(texArr, idx, fileName, option):
-
-    glBindTexture(GL_TEXTURE_2D, texArr[idx])
+def setTexture(fileName, option):
     imgW, imgH, myImage = loadImage(fileName)
     print(imgW, imgH, myImage)
 
@@ -40,10 +35,9 @@ def setTexture(texArr, idx, fileName, option):
 
 
 
-def drawQuad(x,y,z, angle) :
+def drawQuad(x,y,z) :
     glPushMatrix()
     glTranslatef(x,y,z)
-    glRotatef(angle, 1,1,1)
     glBegin(GL_QUADS)
     glTexCoord2f(0,0)
     glVertex3fv([-1, 1, 0])
@@ -75,8 +69,7 @@ def myDisplay():
 
     time += 0.1
 
-    glBindTexture(GL_TEXTURE_2D, texArr[0])
-    drawQuad(0,0,0, 0)
+    drawQuad(0,0,0)
 
 
     glFlush()
@@ -84,14 +77,11 @@ def myDisplay():
     return
 
 def GLInit() :
-    global nTex, texArr
 
-    texArr = glGenTextures(nTex)
     # clear color setting
     glClearColor(0, 0, 0, 1)
     glEnable(GL_DEPTH_TEST)
-    setTexture(texArr, 0, "tile1.jpg", GL_RGB)
-    setTexture(texArr, 1, "baboon.jpg", GL_RGB)
+    setTexture("spheremap.jpg", GL_RGB)
     glEnable(GL_LIGHTING)
     glEnable(GL_LIGHT0)
     glEnable(GL_TEXTURE_2D)
@@ -118,6 +108,5 @@ def main(arg) :
 
 if __name__ == "__main__" :
     main(sys.argv)
-
 
 ```

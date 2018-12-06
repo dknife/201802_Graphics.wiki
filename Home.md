@@ -423,3 +423,5 @@
 [강의 7 텍스처](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec8_textureA.pdf)
 
 [강의 8 텍스처 2](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Lec9_multitexture.pdf)
+
+[강의 9:프래그먼트](https://github.com/dknife/201802_Graphics/raw/master/LectureNotes/Fragment%20Techniques.pptx)

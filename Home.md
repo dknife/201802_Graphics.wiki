@@ -68,6 +68,8 @@
 
 >> [[실습 10-1-2d glMultiTexCoord를 사용하여 매핑 실행|2018_Graphics_mTexture_01d]]
 
+>> [[실습 10-1-2e 3개의 텍스처 적용|2018_Graphics_mTexture_01e]]
+
 ### 실습 9 텍스처 2
 
 #### 1분반

@@ -57,7 +57,6 @@ def myReshape(w, h) :
 
 
 def myDisplay():
-    global time, texArr
 
     glClear(GL_COLOR_BUFFER_BIT | GL_DEPTH_BUFFER_BIT)
     glMatrixMode(GL_MODELVIEW)
@@ -65,8 +64,6 @@ def myDisplay():
     gluLookAt(0,0,3, 0,0,0, 0,1,0)
 
     drawQuad(0,0,0)
-
-
     glFlush()
 
     return
@@ -76,8 +73,9 @@ def GLInit() :
     # clear color setting
     glClearColor(0, 0, 0, 1)
     glEnable(GL_DEPTH_TEST)
-    setTexture("spheremap.jpg", GL_RGB)
 
+    setTexture("spheremap.jpg", GL_RGB)
+    setTexture("texture.jpg", GL_RGB)
     glEnable(GL_TEXTURE_2D)
 
 

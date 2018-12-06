@@ -60,7 +60,9 @@
 
 #### 2분반
 
-[[실습 10-2-1 다중텍스처 준비|2018_Graphics_mTexture_01]]
+[[실습 10-1-2 다중텍스처 준비|2018_Graphics_mTexture_01]]
+
+>> [[실습 10-1-2b glBindTexture 적용|2018_Graphics_mTexture_01b]]
 
 
 ### 실습 9 텍스처 2

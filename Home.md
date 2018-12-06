@@ -64,6 +64,7 @@
 
 >> [[실습 10-1-2b glBindTexture 적용|2018_Graphics_mTexture_01b]]
 
+>> [[실습 10-1-2c glActiveTexture 적용|2018_Graphics_mTexture_01c]]
 
 ### 실습 9 텍스처 2
 

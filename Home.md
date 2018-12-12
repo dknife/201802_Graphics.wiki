@@ -78,9 +78,11 @@
 
 >> [[실습 11-4-2 블렌딩 완성|2018_Graphics_fragment_04bx]]
 
-[[실습 11-5-2 스텐실 버퍼로 거울 만들기 준비|2018_Graphics_fragment_05]]
+[[실습 11-5-2a 스텐실 적용하기|2018_Graphics_fragment_05a]]
 
->> [[실습 11-5-2 스텐실 버퍼로 거울 만들기 완성|2018_Graphics_fragment_05bx]]
+[[실습 11-5-2b 스텐실 버퍼로 거울 만들기 준비|2018_Graphics_fragment_05]]
+
+>> [[실습 11-5-2bx 스텐실 버퍼로 거울 만들기 완성|2018_Graphics_fragment_05bx]]
 
 ### 실습 10 다중 텍스처
 

@@ -60,23 +60,23 @@
 
 [[실습 11-1-2 모션 블러 준비|2018_Graphics_fragment_01]]
 
->> [[실습 11-1-2 모션 블러 완성|2018_Graphics_fragment_01b]]
+>> [[실습 11-1-2 모션 블러 완성|2018_Graphics_fragment_01bx]]
 
 [[실습 11-2-2 Depth of Field 준비|2018_Graphics_fragment_02]]
 
->> [[실습 11-2-2 Depth of Field 완성|2018_Graphics_fragment_02b]]
+>> [[실습 11-2-2 Depth of Field 완성|2018_Graphics_fragment_02bx]]
 
 [[실습 11-3-2 블렌딩 준비|2018_Graphics_fragment_03]]
 
->> [[실습 11-3-2 블렌딩 완성|2018_Graphics_fragment_03b]]
+>> [[실습 11-3-2 블렌딩 완성|2018_Graphics_fragment_03bx]]
 
 [[실습 11-4-2 입체 객체 블렌딩 준비|2018_Graphics_fragment_04]]
 
->> [[실습 11-4-2 블렌딩 완성|2018_Graphics_fragment_04b]]
+>> [[실습 11-4-2 블렌딩 완성|2018_Graphics_fragment_04bx]]
 
 [[실습 11-5-2 스텐실 버퍼로 거울 만들기 준비|2018_Graphics_fragment_05]]
 
->> [[실습 11-5-2 스텐실 버퍼로 거울 만들기 완성|2018_Graphics_fragment_05b]]
+>> [[실습 11-5-2 스텐실 버퍼로 거울 만들기 완성|2018_Graphics_fragment_05bx]]
 
 ### 실습 10 다중 텍스처
 

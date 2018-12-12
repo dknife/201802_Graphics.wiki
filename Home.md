@@ -70,7 +70,9 @@
 
 [[실습 11-3-2 블렌딩 준비|2018_Graphics_fragment_03]]
 
->> [[실습 11-3-2 블렌딩 완성|2018_Graphics_fragment_03bx]]
+>> [[실습 11-3-2 블렌딩 완성 1|2018_Graphics_fragment_03b]]
+
+>> [[실습 11-3-2 블렌딩 완성 2|2018_Graphics_fragment_03bx]]
 
 [[실습 11-4-2 입체 객체 블렌딩 준비|2018_Graphics_fragment_04]]
 
